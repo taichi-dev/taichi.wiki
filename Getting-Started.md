@@ -18,9 +18,15 @@ Install `ffmpeg` is you want to make videos.
 ```shell
 mkdir output
 cd output
+mkdir tasks
 cmake ..
 make -j
 ```
+
+### Environment variables
+Add ~/python to `$PYTHON_PATH`
+Add ~/output to `$TAICHI_BIN_DIR`
+Add ~/tasks to `$TAICHI_OUTPUT_DIR`
 
 ### Test your configurations
 ```shell
