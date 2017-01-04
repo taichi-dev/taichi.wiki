@@ -38,8 +38,20 @@ $ python
 There should be no errors.
 
 ## Linux (Ubuntu 16.04)
+Add to ~/.bashrc:
+``` shell
+export TAICHI_ROOT='the root folder of taichi'
+export TAICHI_BIN_DIR=${TAICHI_ROOT}/taichi/build
+export TAICHI_OUTPUT_DIR=${TAICHI_ROOT}/taichi_outputs
+export TAICHI_ASSET_DIR=${TAICHI_ROOT}/taichi_assets
+export PYTHONPATH=${TAICHI_ROOT}/taichi/python/:${PYTHONPATH}
+export LD_LIBRARY_PATH=/usr/lib64:${LD_LIBRARY_PATH}
+```
+
+Install everything and build `taichi`:
+
 ```shell
-export TAICHI_ROOT='the folder to build taichi'
+export TAICHI_ROOT='the root folder of taichi (usually contained taichi, taichi_assets, taichi_outputs)'
 mkdir -p $TAICHI_ROOT
 sudo apt-get install git cmake build-essential g++ libboost-python-dev libboost-system-dev libtbb-dev alien dpkg-dev debhelper libpython2.7-dev python-numpy freeglut3-dev python-opencv python-scipy
 cd $TAICHI_ROOT
@@ -60,6 +72,9 @@ cd taichi
 mkdir build && cd build && cmake ..
 make -j 2
 ```
+
+TODO: remove opencv (just for displaying images) & scipy (gaussian filter in post processing)
+
 
 ## Windows
 
