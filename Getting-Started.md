@@ -52,6 +52,11 @@ export LD_LIBRARY_PATH=/usr/lib64:${LD_LIBRARY_PATH}
 Install everything and build `taichi`:
 
 ```shell
+
+# Reload environment varialbes
+
+source ~/.bashrc
+
 mkdir -p $TAICHI_ROOT
 
 # Install prerequisites
