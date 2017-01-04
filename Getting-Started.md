@@ -53,7 +53,9 @@ Install everything and build `taichi`:
 
 ```shell
 mkdir -p $TAICHI_ROOT
-# Install prerequisits
+
+# Install prerequisites
+
 sudo apt-get install git cmake build-essential g++ libboost-python-dev libboost-system-dev libtbb-dev alien dpkg-dev debhelper libpython2.7-dev python-numpy freeglut3-dev python-opencv python-scipy
 cd $TAICHI_ROOT
 git clone https://github.com/IteratorAdvance/taichi
@@ -72,6 +74,7 @@ sudo dpkg -i embree-devel_2.13.0-2_amd64.deb
 sudo dpkg -i embree-examples_2.13.0-2_amd64.deb
 
 # Build
+
 cd taichi
 mkdir build && cd build && cmake ..
 make -j 2
