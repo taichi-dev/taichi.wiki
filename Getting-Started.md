@@ -37,7 +37,30 @@ $ python
 ```
 There should be no errors.
 
-## Linux
+## Linux (Ubuntu 16.04)
+```shell
+export TAICHI_ROOT='the folder to build taichi'
+mkdir -p $TAICHI_ROOT
+sudo apt-get install git cmake build-essential g++ libboost-python-dev libboost-system-dev libtbb-dev alien dpkg-dev debhelper libpython2.7-dev python-numpy freeglut3-dev python-opencv python-scipy
+cd $TAICHI_ROOT
+git clone https://github.com/IteratorAdvance/taichi
+mkdir build
+cd build
+
+wget https://github.com/embree/embree/releases/download/v2.13.0/embree-2.13.0.x86_64.rpm.tar.gz
+tar xzf embree-2.13.0.x86_64.rpm.tar.gz
+sudo alien embree-lib-2.13.0-1.x86_64.rpm
+sudo alien embree-devel-2.13.0-1.x86_64.rpm
+sudo alien embree-examples-2.13.0-1.x86_64.rpm
+sudo dpkg -i embree-lib_2.13.0-2_amd64.deb
+sudo dpkg -i embree-devel_2.13.0-2_amd64.deb
+sudo dpkg -i embree-examples_2.13.0-2_amd64.deb
+
+cd taichi
+mkdir build && cd build && cmake ..
+make -j 2
+```
+
 ## Windows
 
 #Hello World
