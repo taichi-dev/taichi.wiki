@@ -52,13 +52,15 @@ export LD_LIBRARY_PATH=/usr/lib64:${LD_LIBRARY_PATH}
 Install everything and build `taichi`:
 
 ```shell
-export TAICHI_ROOT='the root folder of taichi (usually contained taichi, taichi_assets, taichi_outputs)'
 mkdir -p $TAICHI_ROOT
+# Install prerequisits
 sudo apt-get install git cmake build-essential g++ libboost-python-dev libboost-system-dev libtbb-dev alien dpkg-dev debhelper libpython2.7-dev python-numpy freeglut3-dev python-opencv python-scipy
 cd $TAICHI_ROOT
 git clone https://github.com/IteratorAdvance/taichi
 mkdir build
 cd build
+
+# Install Embree
 
 wget https://github.com/embree/embree/releases/download/v2.13.0/embree-2.13.0.x86_64.rpm.tar.gz
 tar xzf embree-2.13.0.x86_64.rpm.tar.gz
@@ -69,6 +71,7 @@ sudo dpkg -i embree-lib_2.13.0-2_amd64.deb
 sudo dpkg -i embree-devel_2.13.0-2_amd64.deb
 sudo dpkg -i embree-examples_2.13.0-2_amd64.deb
 
+# Build
 cd taichi
 mkdir build && cd build && cmake ..
 make -j 2
