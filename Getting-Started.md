@@ -44,6 +44,7 @@ export TAICHI_ROOT='the root folder of taichi'
 export TAICHI_BIN_DIR=${TAICHI_ROOT}/taichi/build
 export TAICHI_OUTPUT_DIR=${TAICHI_ROOT}/taichi_outputs
 export TAICHI_ASSET_DIR=${TAICHI_ROOT}/taichi_assets
+export TAICHI_NUM_THREADS=2 # or any other number
 export PYTHONPATH=${TAICHI_ROOT}/taichi/python/:${PYTHONPATH}
 export LD_LIBRARY_PATH=/usr/lib64:${LD_LIBRARY_PATH}
 ```
