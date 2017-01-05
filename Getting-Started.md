@@ -15,7 +15,7 @@ Download and install [Intel Embree](https://embree.github.io/downloads.html) and
 
 Install `ffmpeg` if you want to make videos.
 
-Append the following environment variables to ~/.bashrc:
+Append the following environment variables to ~/.bashrc: (replace the content of TAICHI_ROOT_DIR with your chosen folder)
 
 ``` shell
 export TAICHI_ROOT_DIR='the root folder of taichi, like /Users/Iterator/repos/'
@@ -51,7 +51,7 @@ $ python
 There should be no errors.
 
 ## Linux (Ubuntu 16.04)
-Append the following environment variables to ~/.bashrc:
+Append the following environment variables to ~/.bashrc: (replace the content of TAICHI_ROOT_DIR with your chosen folder)
 
 ``` shell
 export TAICHI_ROOT_DIR='the root folder of taichi, like /home/iterator/repos/'
