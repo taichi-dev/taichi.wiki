@@ -18,9 +18,9 @@ Install `ffmpeg` if you want to make videos.
 Append the following environment variables to ~/.bashrc:
 
 ``` shell
-export TAICHI_ROOT='the root folder of taichi, like /Users/Iterator/repos/'
+export TAICHI_ROOT_DIR='the root folder of taichi, like /Users/Iterator/repos/'
 export TAICHI_NUM_THREADS=2 # or any other number
-export PYTHONPATH=$TAICHI_ROOT/taichi/python/:$PYTHONPATH
+export PYTHONPATH=$TAICHI_ROOT_DIR/taichi/python/:$PYTHONPATH
 ```
 
 ### Building
@@ -28,16 +28,15 @@ export PYTHONPATH=$TAICHI_ROOT/taichi/python/:$PYTHONPATH
 
 source ~/.bashrc
 
-mkdir -p $TAICHI_ROOT
-cd $TAICHI_ROOT
+mkdir -p $TAICHI_ROOT_DIR
+cd $TAICHI_ROOT_DIR
 mkdir taichi_outputs
 git clone https://github.com/IteratorAdvance/taichi
 git clone https://github.com/IteratorAdvance/taichi_assets # Optional, only if you would like to run examples
 cd taichi
-# Build
-mkdir build
-cd build
 
+# Build
+mkdir build && cd build
 cmake ..
 make -j 2
 ```
@@ -55,9 +54,9 @@ There should be no errors.
 Append the following environment variables to ~/.bashrc:
 
 ``` shell
-export TAICHI_ROOT='the root folder of taichi, like /home/iterator/repos/'
+export TAICHI_ROOT_DIR='the root folder of taichi, like /home/iterator/repos/'
 export TAICHI_NUM_THREADS=2 # or any other number
-export PYTHONPATH=$TAICHI_ROOT/taichi/python/:$PYTHONPATH
+export PYTHONPATH=$TAICHI_ROOT_DIR/taichi/python/:$PYTHONPATH
 export LD_LIBRARY_PATH=/usr/lib64:$LD_LIBRARY_PATH
 ```
 
@@ -69,19 +68,17 @@ Install everything and build `taichi`:
 
 source ~/.bashrc
 
-mkdir -p $TAICHI_ROOT
+mkdir -p $TAICHI_ROOT_DIR
 
 # Install prerequisites
 
 sudo apt-get install git cmake build-essential g++ libboost-python-dev libboost-system-dev libtbb-dev alien dpkg-dev debhelper libpython2.7-dev python-numpy freeglut3-dev python-opencv python-scipy
 
-cd $TAICHI_ROOT
+cd $TAICHI_ROOT_DIR
 mkdir taichi_outputs
 git clone https://github.com/IteratorAdvance/taichi
 git clone https://github.com/IteratorAdvance/taichi_assets # Optional, only if you would like to run examples
-cd taichi
-mkdir build
-cd build
+cd taichi && mkdir build && cd build
 
 # Install Embree
 
