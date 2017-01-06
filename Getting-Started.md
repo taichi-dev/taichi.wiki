@@ -10,6 +10,7 @@ With homebrew:
 Install boost (with boost::python)
 ```shell
 brew install boost --with-python
+brew install boost-python
 ```
 Download and install [Intel Embree](https://embree.github.io/downloads.html) and [Intel TBB](https://www.threadingbuildingblocks.org/download#stable-releases).
 
