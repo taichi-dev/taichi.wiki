@@ -24,6 +24,13 @@ export TAICHI_NUM_THREADS=2 # or any other number
 export PYTHONPATH=$TAICHI_ROOT_DIR/taichi/python/:$PYTHONPATH
 ```
 
+You may have to change the 55th line of CMakeLists.txt:
+```
+    set(PYTHON_LIBRARIES "/Users/Iterator/homebrew/Cellar/python/2.7.8_1/Frameworks/Python.framework/Versions/2.7/lib/libpython2.7.dylib")
+```
+to your libpython2.7.dylib. Usually OS X users have different versions of Python and CMake doesn't find the correct one and results in conflict with boost::python. I'll find a better solution soon.
+
+
 ### Building
 ```shell
 
