@@ -51,7 +51,7 @@ $ python
 ```
 There should be no errors.
 
-## Linux (Ubuntu 16.04)
+## Linux (Ubuntu 16.04 for example)
 Append the following environment variables to ~/.bashrc: (replace the content of TAICHI_ROOT_DIR with your chosen folder)
 
 ``` shell
