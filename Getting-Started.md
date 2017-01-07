@@ -3,6 +3,10 @@
 
 Install `Python 2.7` if you do not have one.
 
+```
+pip install numpy futures watchdog Pillow
+```
+
 Taichi depends on `Boost`, `Intel Embree`, and `Intel TBB`. `ffmpeg` is required
 only if you would like to make videos.
 
@@ -89,7 +93,7 @@ mkdir -p $TAICHI_ROOT_DIR
 
 # Install prerequisites
 
-sudo apt-get install git cmake build-essential g++ libboost-python-dev libboost-system-dev libtbb-dev alien dpkg-dev debhelper libpython2.7-dev python-numpy freeglut3-dev python-opencv python-scipy
+sudo apt-get install git cmake build-essential g++ libboost-python-dev libboost-system-dev libtbb-dev alien dpkg-dev debhelper libpython2.7-dev python-numpy freeglut3-dev python-opencv python-scipy python-tk
 
 cd $TAICHI_ROOT_DIR
 mkdir taichi_outputs
