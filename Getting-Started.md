@@ -4,7 +4,7 @@
 Install `Python 2.7` if you do not have one.
 
 ```
-pip install numpy futures watchdog Pillow
+pip install numpy future futures watchdog Pillow
 ```
 
 Taichi depends on `Boost`, `Intel Embree`, and `Intel TBB`. `ffmpeg` is required
