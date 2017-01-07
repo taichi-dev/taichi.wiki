@@ -1,5 +1,5 @@
 # Installation
-Dependencies
+##Dependencies
 
 Install `Python 2.7` if you do not have one.
 
