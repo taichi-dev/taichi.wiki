@@ -133,3 +133,8 @@ TODO: remove dependencies on opencv (just for displaying images) & scipy (gaussi
 ## Windows
 
 #Hello World
+
+#Common Questions
+
+- When `import taichi as tc`, I get `TypeError: __init__() should return None, not 'NoneType'`
+This is probably caused by differnt versions of python (like 2.7.10 v.s. 2.7.8) used in linking with boost::python and taichi, respectively. Make sure to use the same version.
