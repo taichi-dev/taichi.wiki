@@ -1,7 +1,16 @@
 # Installation
 Dependencies
+
+Install `Python 2.7` if you do not have one.
+
 Taichi depends on `Boost`, `Intel Embree`, and `Intel TBB`. `ffmpeg` is required
 only if you would like to make videos.
+
+If you have multiple versions of python, make sure the `python` command in `bash/zsh/fish` is the one you used when installing `boost::python`, before executing `cmake`. If not, please specify the `python` executable as an option to cmake, like:
+
+```
+cmake .. -DPYTHON_EXECUTABLE:FILEPATH=/usr/bin/python2.7
+``` 
 
 ## Mac OS X
 
