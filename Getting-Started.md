@@ -128,8 +128,6 @@ $ python
 ```
 There should be no errors.
 
-TODO: remove dependencies on scipy (gaussian filter in post processing)
-
 ## Windows
 
 #Hello World
