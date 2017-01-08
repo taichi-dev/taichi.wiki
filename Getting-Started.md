@@ -40,7 +40,7 @@ export TAICHI_ROOT_DIR='the root folder of taichi, like /Users/Iterator/repos/'
 export TAICHI_NUM_THREADS=2 # or any other number
 export PYTHONPATH=$TAICHI_ROOT_DIR/taichi/python/:$PYTHONPATH
 ```
-**Maybe only on my MacOSX: ** Every time you start a bash, please `source ~/.bashrc`, otherwise these environment variables won't be defined, and you will get `ImportError: No module named taichi` error when you run the **test** below.
+**Maybe just on my MacOSX:** Every time you start a bash, please `source ~/.bashrc`, otherwise these environment variables won't be defined, and you will get `ImportError: No module named taichi` error when you run the **test** below.
 
 You may have to change the 55th(**not necessarily at 55th**) line of CMakeLists.txt:
 ```
