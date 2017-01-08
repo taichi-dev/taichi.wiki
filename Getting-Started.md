@@ -1,16 +1,23 @@
 # Installation
 ##Dependencies
 
-Install `Python 2.7` if you do not have one.
+**Install `Python 2.7` and `pip` if you do not have these.** `Taichi` now supports only `Python 2.7`. We will add `Python 3` support but earlier versions like 2.6 will probably not be supported.)
 
+And then install python dependencies via `pip`:
 ```
 pip install numpy future futures watchdog Pillow
 ```
 
+On Mac OS X, you can also install everything about python **with MacPorts:**
+```
+port install python27 p27-numpy p27-future p27-futures p27-watchdog p27-Pillow
+```
+
+
 Taichi depends on `Boost`, `Intel Embree`, and `Intel TBB`. `ffmpeg` is required
 only if you would like to make videos.
 
-If you have multiple versions of python, make sure the `python` command in `bash/zsh/fish` is the one you used when installing `boost::python`, before executing `cmake`. If not, please specify the `python` executable as an option to cmake, like:
+If you have multiple versions of python, make sure the `python` command in your shell is the one you used when installing `boost::python`, before executing `cmake`. If not, please specify the `python` executable as an option to cmake, like:
 
 ```
 cmake .. -DPYTHON_EXECUTABLE:FILEPATH=/usr/bin/python2.7
@@ -19,19 +26,18 @@ cmake .. -DPYTHON_EXECUTABLE:FILEPATH=/usr/bin/python2.7
 ## Mac OS X
 
 ### Prerequisites
-With homebrew:
+
+Download and install [Intel Embree](https://embree.github.io/downloads.html) and [Intel TBB](https://www.threadingbuildingblocks.org/download#stable-releases).
+
+Install [ffmpeg](https://ffmpeg.org/download.html) if you want to make videos with `Taichi`.
+
 Install boost (with boost::python)
+
+**With homebrew:**
 ```shell
 brew install boost --with-python
 brew install boost-python
 ```
-Download and install [Intel Embree](https://embree.github.io/downloads.html) and [Intel TBB](https://www.threadingbuildingblocks.org/download#stable-releases).
-
-Install `ffmpeg` if you want to make videos.
-
-**With MacPorts** 
-(if you use Python2.7)  
-port install python27 p27-numpy p27-future p27-futures p27-watchdog p27-Pillow (maybe also p27-scipy?)
 
 Append the following environment variables to ~/.bashrc: (replace the content of TAICHI_ROOT_DIR with your chosen folder)
 
@@ -40,14 +46,7 @@ export TAICHI_ROOT_DIR='the root folder of taichi, like /Users/Iterator/repos/'
 export TAICHI_NUM_THREADS=2 # or any other number
 export PYTHONPATH=$TAICHI_ROOT_DIR/taichi/python/:$PYTHONPATH
 ```
-**Maybe just on my MacOSX:** Every time you start a bash, please `source ~/.bashrc`, otherwise these environment variables won't be defined, and you will get `ImportError: No module named taichi` error when you run the **test** below.
-
-You may have to change the 55th(**not necessarily at 55th**) line of CMakeLists.txt:
-```
-    set(PYTHON_LIBRARIES "/Users/Iterator/homebrew/Cellar/python/2.7.8_1/Frameworks/Python.framework/Versions/2.7/lib/libpython2.7.dylib")
-```
-to your libpython2.7.dylib. Usually OS X users have different versions of Python and CMake doesn't find the correct one and results in conflict with boost::python. I'll find a better solution soon.
-
+[//]: # (**Maybe just on my MacOSX:** Every time you start a bash, please `source ~/.bashrc`, otherwise these environment variables won't be defined, and you will get `ImportError: No module named taichi` error when you run the **test** below.)
 
 ### Building
 ```shell
