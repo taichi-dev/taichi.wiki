@@ -93,7 +93,7 @@ mkdir -p $TAICHI_ROOT_DIR
 
 # Install prerequisites
 
-sudo apt-get install git cmake build-essential g++ libboost-python-dev libboost-system-dev libtbb-dev alien dpkg-dev debhelper libpython2.7-dev python-numpy freeglut3-dev python-opencv python-scipy python-tk python-imaging-tk
+sudo apt-get install git cmake build-essential g++ libboost-python-dev libboost-system-dev libtbb-dev alien dpkg-dev debhelper libpython2.7-dev python-numpy freeglut3-dev python-scipy python-tk python-imaging-tk
 
 cd $TAICHI_ROOT_DIR
 mkdir taichi_outputs
@@ -128,7 +128,7 @@ $ python
 ```
 There should be no errors.
 
-TODO: remove dependencies on opencv (just for displaying images) & scipy (gaussian filter in post processing)
+TODO: remove dependencies on scipy (gaussian filter in post processing)
 
 ## Windows
 
