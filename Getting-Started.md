@@ -30,7 +30,9 @@ Download and install [Intel Embree](https://embree.github.io/downloads.html) and
 Install `ffmpeg` if you want to make videos.
 
 **With MacPorts**
+
 (if you use Python2.7)
+
 port install python27 p27-numpy p27-future p27-futures p27-watchdog p27-Pillow (maybe also p27-scipy?)
 
 Append the following environment variables to ~/.bashrc: (replace the content of TAICHI_ROOT_DIR with your chosen folder)
