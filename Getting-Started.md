@@ -29,6 +29,10 @@ Download and install [Intel Embree](https://embree.github.io/downloads.html) and
 
 Install `ffmpeg` if you want to make videos.
 
+**With MacPorts**
+(if you use Python2.7)
+port install python27 p27-numpy p27-future p27-futures p27-watchdog p27-Pillow (maybe also p27-scipy?)
+
 Append the following environment variables to ~/.bashrc: (replace the content of TAICHI_ROOT_DIR with your chosen folder)
 
 ``` shell
@@ -36,8 +40,9 @@ export TAICHI_ROOT_DIR='the root folder of taichi, like /Users/Iterator/repos/'
 export TAICHI_NUM_THREADS=2 # or any other number
 export PYTHONPATH=$TAICHI_ROOT_DIR/taichi/python/:$PYTHONPATH
 ```
+**Maybe only on my MacOSX: ** Every time you start a bash, please `source ~/.bashrc`, otherwise these environment variables won't be defined, and you will get `ImportError: No module named taichi` error when you run the **test** below.
 
-You may have to change the 55th line of CMakeLists.txt:
+You may have to change the 55th(**not necessarily at 55th**) line of CMakeLists.txt:
 ```
     set(PYTHON_LIBRARIES "/Users/Iterator/homebrew/Cellar/python/2.7.8_1/Frameworks/Python.framework/Versions/2.7/lib/libpython2.7.dylib")
 ```
@@ -113,7 +118,7 @@ sudo dpkg -i embree-devel_2.13.0-2_amd64.deb
 sudo dpkg -i embree-examples_2.13.0-2_amd64.deb
 
 # Build Taichi
-cmake ..
+cmake .. (or cmake .. -DPYTHON_EXECUTABLE:FILEPATH=/usr/bin/python2.7)
 make -j 2
 ```
 
