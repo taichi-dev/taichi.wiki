@@ -63,7 +63,7 @@ cd taichi
 # Build
 mkdir build && cd build
 cmake ..
-make -j 2
+make -j $TAICHI_NUM_THREADS
 ```
 
 ### Test your configurations
