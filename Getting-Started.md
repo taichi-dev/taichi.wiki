@@ -65,6 +65,11 @@ mkdir build && cd build
 cmake ..
 make -j $TAICHI_NUM_THREADS
 ```
+**CAUTION:** If you use MacPorts to install prerequisites, you may need to add something like
+`link_directories(/opt/local/lib)`
+to `CMakeLists.txt` to specify the library path of those prerequisites.
+Otherwise, you probably will get link error when `make -j 2`
+
 
 ### Test your configurations
 ```shell
