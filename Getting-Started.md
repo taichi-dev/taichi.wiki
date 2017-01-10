@@ -55,7 +55,6 @@ source ~/.bashrc
 
 mkdir -p $TAICHI_ROOT_DIR
 cd $TAICHI_ROOT_DIR
-mkdir taichi_outputs
 git clone https://github.com/IteratorAdvance/taichi
 git clone https://github.com/IteratorAdvance/taichi_assets # Optional, only if you would like to run examples
 cd taichi
@@ -105,7 +104,6 @@ mkdir -p $TAICHI_ROOT_DIR
 sudo apt-get install git cmake build-essential g++ libboost-python-dev libboost-system-dev libtbb-dev alien dpkg-dev debhelper libpython2.7-dev python-numpy freeglut3-dev python-scipy python-tk python-imaging-tk
 
 cd $TAICHI_ROOT_DIR
-mkdir taichi_outputs
 git clone https://github.com/IteratorAdvance/taichi
 git clone https://github.com/IteratorAdvance/taichi_assets # Optional, only if you would like to run examples
 cd taichi && mkdir build && cd build
