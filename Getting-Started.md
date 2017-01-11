@@ -35,7 +35,7 @@ Install boost (with boost::python)
 
 **With homebrew:**
 ```shell
-brew install boost --with-python
+brew install boost
 brew install boost-python
 ```
 
