@@ -64,11 +64,9 @@ mkdir build && cd build
 cmake ..
 make -j $TAICHI_NUM_THREADS
 ```
-**CAUTION:** If you use MacPorts to install prerequisites, you may need to add something like
-`link_directories(/opt/local/lib)`
-to `CMakeLists.txt` to specify the library path of those prerequisites.
-Otherwise, you probably will get link error when `make -j 2`
-
+**CAUTION:** If you use MacPorts to install prerequisites, you may need to  
+1. add `link_directories(/opt/local/lib)` to `CMakeLists.txt` to specify the library path of those prerequisites. Otherwise, you probably will get link error when `make -j 2`  
+2. replace `set(PYTHON_LIBRARIES ${PYTHON_LIBRARY})` with `set(PYTHON_LIBRARIES "/opt/local/lib/libpython2.7.dylib")`. Otherwise, you probably will get `module not properly initialized` error when you run `Test your configurations`
 
 ### Test your configurations
 ```shell
