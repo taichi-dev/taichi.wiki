@@ -1,7 +1,7 @@
 # Installation
 ##Dependencies
 
-**Install `Python 2.7` and `pip` if you do not have these.** `Taichi` now supports only `Python 2.7`. We will add `Python 3` support but earlier versions like 2.6 will probably not be supported.)
+**Install `Python 2.7 (64 bit)` and `pip` if you do not have these.** `Taichi` now supports only `Python 2.7`. We will add `Python 3` support but earlier versions like 2.6 will probably not be supported.)
 
 And then install python dependencies via `pip`:
 ```
@@ -68,15 +68,6 @@ make -j $TAICHI_NUM_THREADS
 1. add `link_directories(/opt/local/lib)` to `CMakeLists.txt` to specify the library path of those prerequisites. Otherwise, you probably will get link error when `make -j 2`  
 2. replace `set(PYTHON_LIBRARIES ${PYTHON_LIBRARY})` with `set(PYTHON_LIBRARIES "/opt/local/lib/libpython2.7.dylib")`. Otherwise, you probably will get `module not properly initialized` error when you run `Test your configurations`
 
-### Test your configurations
-```shell
-$ python
-```
-```python
->>> import taichi as tc
-```
-There should be no errors.
-
 ## Linux (Ubuntu 16.04 for example)
 Append the following environment variables to ~/.bashrc: (replace the content of TAICHI_ROOT_DIR with your chosen folder)
 
@@ -124,23 +115,42 @@ make -j 2
 
 Done.
 
-### Test your configurations
-```shell
-$ python
-```
-```python
->>> import taichi as tc
-```
-There should be no errors.
-
 ## Windows
-Coming soon.
+Taichi builds on Windows with `Visual Studio 2015`.
+
+Download and install [Intel Embree](https://embree.github.io/downloads.html) and [Intel TBB](https://www.threadingbuildingblocks.org/download#stable-releases).
+
+Install [ffmpeg](https://ffmpeg.org/download.html) if you want to make videos with `Taichi`.
+
+Install boost (with boost::python)
+
+Setup:
+ - Set two environment variables: `TAICHI_ROOT_DIR` to `C:\projects\taichi\`, and `PYTHONPATH` to `%TAICHI_ROOT_DIR%/taichi/python/`
+ - Open a command line (cmd), do the following:
+```cmd
+cd %TAICHI_ROOT_DIR%
+git clone https://github.com/IteratorAdvance/taichi
+git clone https://github.com/IteratorAdvance/taichi_assets
+cd %TAICHI_ROOT_DIR%\taichi
+md build
+cd build
+cmake -G "Visual Studio 14 Win64" ..
+msbuild /p:Configuration=Release /p:Platform=x64 /m taichi.sln
+```
+
+# Test Configurations
+
+```shell
+$ python -c 'import taichi as tc'
+```
+and there should be no errors.
+
 
 #Hello World
 
 Please see [examples](https://github.com/IteratorAdvance/taichi/tree/master/python/examples).
 
-#Common Questions
+#F.A.Q.
 
 - When `import taichi as tc`, I get `TypeError: __init__() should return None, not 'NoneType'`
 
