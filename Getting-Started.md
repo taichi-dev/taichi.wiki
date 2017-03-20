@@ -137,6 +137,6 @@ $ python -c 'import taichi as tc'
 and there should be no errors.
 
 
-#Hello World
+# Hello World
 
 Please see [examples](https://github.com/yuanming-hu/taichi/tree/master/python/examples).
