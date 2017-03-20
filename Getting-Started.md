@@ -1,5 +1,5 @@
 # Installation
-##Dependencies
+## Dependencies
 
 **Install `Python 2.7 (64 bit)` and `pip` if you do not have these.** `Taichi` now supports only `Python 2.7`. We will add `Python 3` support but earlier versions like 2.6 will probably not be supported.)
 
