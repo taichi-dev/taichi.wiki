@@ -14,10 +14,10 @@ port install python27 p27-numpy p27-future p27-futures p27-watchdog p27-Pillow p
 ```
 
 
-Taichi depends on `Boost`, `Intel Embree`, and `Intel TBB`. `ffmpeg` is required
+Taichi depends on `Intel Embree`, and `Intel TBB`. `ffmpeg` is required
 only if you would like to make videos.
 
-If you have multiple versions of python, make sure the `python` command in your shell is the one you used when installing `boost::python`, before executing `cmake`. If not, please specify the `python` executable as an option to cmake, like:
+If you have multiple versions of python, make sure the `python` command in your shell is the one you used, before executing `cmake`. If not, please specify the `python` executable as an option to cmake, like:
 
 ```
 cmake .. -DPYTHON_EXECUTABLE:FILEPATH=/usr/bin/python2.7
@@ -31,13 +31,6 @@ Download and install [Intel Embree](https://embree.github.io/downloads.html) and
 
 Install [ffmpeg](https://ffmpeg.org/download.html) if you want to make videos with `Taichi`.
 
-Install boost (with boost::python)
-
-**With homebrew:**
-```shell
-brew install boost
-brew install boost-python
-```
 
 Append the following environment variables to ~/.bashrc: (replace the content of TAICHI_ROOT_DIR with your chosen folder)
 
@@ -55,8 +48,8 @@ source ~/.bashrc
 
 mkdir -p $TAICHI_ROOT_DIR
 cd $TAICHI_ROOT_DIR
-git clone https://github.com/IteratorAdvance/taichi
-git clone https://github.com/IteratorAdvance/taichi_assets # Optional, only if you would like to run examples
+git clone https://github.com/yuanming-hu/taichi
+git clone https://github.com/yuanming-hu/taichi_assets # Optional, only if you would like to run examples
 cd taichi
 
 # Build
@@ -90,11 +83,11 @@ mkdir -p $TAICHI_ROOT_DIR
 
 # Install prerequisites
 
-sudo apt-get install git cmake build-essential g++ libboost-python-dev libboost-system-dev libtbb-dev alien dpkg-dev debhelper libpython2.7-dev python-numpy freeglut3-dev python-scipy python-tk python-imaging-tk
+sudo apt-get install git cmake build-essential g++ libtbb-dev alien dpkg-dev debhelper libpython2.7-dev python-numpy freeglut3-dev python-scipy python-tk python-imaging-tk
 
 cd $TAICHI_ROOT_DIR
-git clone https://github.com/IteratorAdvance/taichi
-git clone https://github.com/IteratorAdvance/taichi_assets # Optional, only if you would like to run examples
+git clone https://github.com/yuanming-hu/taichi
+git clone https://github.com/yuanming-hu/taichi_assets # Optional, only if you would like to run examples
 cd taichi && mkdir build && cd build
 
 # Install Embree
@@ -122,15 +115,13 @@ Download and install [Intel Embree](https://embree.github.io/downloads.html) and
 
 Install [ffmpeg](https://ffmpeg.org/download.html) if you want to make videos with `Taichi`.
 
-Install boost (with boost::python)
-
 Setup:
  - Set two environment variables: `TAICHI_ROOT_DIR` to `C:\projects\taichi\`, and `PYTHONPATH` to `%TAICHI_ROOT_DIR%/taichi/python/`
  - Open a command line (cmd), do the following:
 ```cmd
 cd %TAICHI_ROOT_DIR%
-git clone https://github.com/IteratorAdvance/taichi
-git clone https://github.com/IteratorAdvance/taichi_assets
+git clone https://github.com/yuanming-hu/taichi
+git clone https://github.com/yuanming-hu/taichi_assets
 cd %TAICHI_ROOT_DIR%\taichi
 md build
 cd build
@@ -148,10 +139,4 @@ and there should be no errors.
 
 #Hello World
 
-Please see [examples](https://github.com/IteratorAdvance/taichi/tree/master/python/examples).
-
-#F.A.Q.
-
-- When `import taichi as tc`, I get `TypeError: __init__() should return None, not 'NoneType'`
-
-This is probably caused by differnt versions of python (like 2.7.10 v.s. 2.7.8) used in linking with boost::python and taichi, respectively. Make sure to use the same version.
+Please see [examples](https://github.com/yuanming-hu/taichi/tree/master/python/examples).
