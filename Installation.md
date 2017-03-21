@@ -84,6 +84,13 @@ mkdir -p $TAICHI_ROOT_DIR
 sudo apt-get install git cmake build-essential g++ libtbb-dev alien dpkg-dev debhelper libpython2.7-dev  freeglut3-dev python-scipy python-tk python-imaging-tk python-pip
 sudo pip install numpy future futures watchdog Pillow scipy pybind11
 
+# Install `g++-6` (if necessary)
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt-get update
+sudo apt-get install gcc-6 g++-6
+export CXX=g++-6
+
+# Clone the source
 cd $TAICHI_ROOT_DIR
 git clone https://github.com/yuanming-hu/taichi
 git clone https://github.com/yuanming-hu/taichi_assets # Optional, only if you would like to run examples
