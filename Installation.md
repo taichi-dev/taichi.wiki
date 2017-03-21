@@ -1,4 +1,3 @@
-# Installation
 ## Dependencies
 
 **Install `Python 2.7 (64 bit)` and `pip` if you do not have these.** `Taichi` now supports only `Python 2.7`. We will add `Python 3` support but earlier versions like 2.6 will probably not be supported.)
@@ -12,7 +11,6 @@ On Mac OS X, you can also install everything about python **with MacPorts:**
 ```
 port install python27 p27-numpy p27-future p27-futures p27-watchdog p27-Pillow p27-scipy p27-pybind11
 ```
-
 
 Taichi depends on `Intel Embree`, and `Intel TBB`. `ffmpeg` is required
 only if you would like to make videos.
