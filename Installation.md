@@ -115,7 +115,7 @@ make -j 2
 Done.
 
 ## Windows
-Taichi builds on Windows with `Visual Studio 2015`.
+Taichi builds on Windows with `Visual Studio 2015/2017`.
 
 Download and install [Intel Embree](https://embree.github.io/downloads.html) and [Intel TBB](https://www.threadingbuildingblocks.org/download#stable-releases).
 
