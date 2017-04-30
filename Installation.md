@@ -7,7 +7,7 @@ And then install python dependencies via `pip`:
 pip install numpy future futures watchdog Pillow scipy pybind11
 ```
 
-On Mac OS X, you can also install everything about python **with MacPorts:**
+Or **with MacPorts (OS X):**
 ```
 port install python27 p27-numpy p27-future p27-futures p27-watchdog p27-Pillow p27-scipy p27-pybind11
 ```
