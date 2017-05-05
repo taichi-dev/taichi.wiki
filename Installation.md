@@ -12,6 +12,22 @@ Or **with MacPorts (OS X):**
 port install python27 p27-numpy p27-future p27-futures p27-watchdog p27-Pillow p27-scipy p27-pybind11
 ```
 
+============2017.05.05(Fri)============================
+If there is no p27-pybind11 in MacPorts, please download the headers from [here](https://github.com/pybind/pybind11), and add this line in taichi/CMakeLists.txt:
+```
+...
+execute_process(COMMAND ${PYTHON_EXECUTABLE} -c "import sys; import pybind11; sys.stdout.write(pybind11.get_include())"
+        OUTPUT_VARIABLE PYBIND11_INCLUDE_DIR
+        RESULT_VARIABLE PYBIND11_IMPORT_RET)
+
+set(PYBIND11_INCLUDE_DIR "your_path/pybind11/include") #add this line
+
+if (NOT PYBIND11_IMPORT_RET)
+    message("    pybind11 include: " ${PYBIND11_INCLUDE_DIR})
+...
+```
+=======================================================
+
 Taichi depends on `Intel Embree`, and `Intel TBB`. `ffmpeg` is required
 only if you would like to make videos.
 
