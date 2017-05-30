@@ -136,7 +136,7 @@ Done.
 Install [ffmpeg](https://ffmpeg.org/download.html) if you want to make videos with `Taichi`.
 
 Setup:
- - Set two environment variables: `TAICHI_ROOT_DIR` to where you put taichi project(e.g. `C:\projects\`), and `PYTHONPATH` to `%TAICHI_ROOT_DIR%/taichi/python/`
+ - Set two environment variables: `TAICHI_ROOT_DIR` to the root folder of taichi, like `D:\projects\`, and `PYTHONPATH` to `%TAICHI_ROOT_DIR%/taichi/python/`
  - Open a command line (cmd), do the following:
 
 ### Taichi builds on Windows with `Visual Studio 2015/2017`.
@@ -152,9 +152,9 @@ cmake -G "Visual Studio 14 Win64" ..
 msbuild /p:Configuration=Release /p:Platform=x64 /m taichi.sln
 ```
 
-### Taichi builds on Windows with `MinGW-w64`.
+### Taichi builds on Windows with `MinGW`.
 
-Install[MinGW-w64](https://sourceforge.net/projects/mingw-w64/)
+Install [MinGW-w64](https://sourceforge.net/projects/mingw-w64/) (only 64 bits supported)
 
 ```cmd
 cd %TAICHI_ROOT_DIR%
@@ -167,7 +167,7 @@ cmake ..
 make -j 2
 ```
 
-`-j 2` means `TAICHI_NUM_THREADS` and you can change it into any other number
+`-j 2` specifies `TAICHI_NUM_THREADS` and you can change it into any other number
 
 
 # Test Configurations
