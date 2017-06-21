@@ -154,7 +154,7 @@ msbuild /p:Configuration=Release /p:Platform=x64 /m taichi.sln
 
 ### Taichi builds on Windows with `MinGW`.
 
-Install [MinGW-w64](https://sourceforge.net/projects/mingw-w64/) (only 64 bits supported)
+Install [MinGW-w64](https://sourceforge.net/projects/mingw-w64/) (only 64 bits supported and choose x86_64 not i686)
 
 ```cmd
 cd %TAICHI_ROOT_DIR%
