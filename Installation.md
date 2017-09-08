@@ -98,7 +98,7 @@ mkdir -p $TAICHI_ROOT_DIR
 
 # Install prerequisites
 
-sudo apt-get install git cmake build-essential g++ libtbb-dev alien dpkg-dev debhelper libpython2.7-dev  freeglut3-dev python-scipy python-tk python-imaging-tk python-pip
+sudo apt-get install git cmake build-essential g++ libtbb-dev alien dpkg-dev debhelper libpython2.7-dev  freeglut3-dev python-scipy python-tk python-imaging-tk python-pip ffmpeg
 sudo pip install numpy future futures watchdog Pillow scipy pybind11
 
 # Install g++-6 (if necessary)
