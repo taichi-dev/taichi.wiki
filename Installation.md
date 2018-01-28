@@ -163,7 +163,7 @@ git clone https://github.com/yuanming-hu/taichi_assets
 cd %TAICHI_ROOT_DIR%\taichi
 mkdir build
 cd build
-cmake ..
+cmake .. -G "MinGW Makefiles"
 make -j 2
 ```
 
