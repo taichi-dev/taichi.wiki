@@ -1,19 +1,20 @@
 # Installation
-
-Make sure you have `python 3.5+` is required.
-
-## One-Stroke Installation
-```
-wget https://raw.githubusercontent.com/yuanming-hu/taichi/master/install.py && python3 install.py
-```
-Suppoprted Platforms (open an issue if you find the script fails):
+Suppoprted Platforms:
  - Ubuntu (gcc 5+)
  - Mac OS X (gcc 5+, clang 4.0+)
  - Windows (Microsoft Visual Studio 2017)
+Make sure you have `python 3.5+`.
 
-## Additional environment variable settings on Windows:
- (Suppose taichi is installed in `DIR/taichi`)
+## Ubuntu and Mac OS X
+`wget https://raw.githubusercontent.com/yuanming-hu/taichi/master/install.py && python3 install.py`
+
+## Windows
+Download and execute [this script](https://raw.githubusercontent.com/yuanming-hu/taichi/master/install.py) with python3.
+
+Additional environment variables:
+ (supposing `taichi` is installed in `DIR/taichi`)
  * Add `DIR/taichi/python` to `PYTHONPATH`
+ * Add `DIR/taichi/bin` to `PATH`
 
 # View results
 ```
