@@ -17,10 +17,8 @@ All macros should begin with `TC_`, e.g. `TC_IMPLEMENT`
 
 ## Templates
 
-## Python Interface Design
+## Python Interfaces
 
-## C++ Interface Design
-
-## License example
+## C++ Interfaces
 
 ## File Templates
