@@ -3,6 +3,7 @@ Suppoprted Platforms:
  - Ubuntu (gcc 5+)
  - Mac OS X (gcc 5+, clang 4.0+)
  - Windows (Microsoft Visual Studio 2017)
+
 Make sure you have `python 3.5+`.
 
 ## Ubuntu and Mac OS X
