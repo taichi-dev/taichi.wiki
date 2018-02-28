@@ -6,7 +6,7 @@ Suppoprted Platforms:
 
 Make sure you have `python 3.5+`.
 
-## Ubuntu and Mac OS X
+## Ubuntu, Arch Linux, and Mac OS X
 `wget https://raw.githubusercontent.com/yuanming-hu/taichi/master/install.py && python3 install.py`
 
 ## Windows
