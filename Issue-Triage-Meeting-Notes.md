@@ -3,7 +3,7 @@
 
 | Task         | Assignee       | Status        | Action       | Note         |
 | :---         |     :---:      |    :---:      | :---         | :---         |
-| Update doc for fastgui | @neozhaoliang @@Vissidarte-Herman | | | |
+| Update doc for fastgui | @neozhaoliang @Vissidarte-Herman | | | |
 | https://github.com/taichi-dev/taichi/issues/5974 | @neozhaoliang | | | |
 | https://github.com/taichi-dev/taichi/issues/6037 | @PENGUINLIONG | | | |
 | https://github.com/taichi-dev/taichi/issues/6122 | @PENGUINLIONG | | | |
