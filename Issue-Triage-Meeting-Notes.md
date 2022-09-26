@@ -10,7 +10,7 @@
 | https://github.com/taichi-dev/taichi/issues/6133 | @jim19930609 | | | |
 | https://github.com/taichi-dev/taichi/issues/6144 | @feisuzhu | | | |
 | https://github.com/taichi-dev/taichi/issues/6107 | @Morki | | | |
-| Vulkan perf regression on Cornell Box example | @turbo0628 | | | |
+| Vulkan perf regression on Cornell Box example | @turbo0628 | | Investigate | |
 | https://github.com/taichi-dev/taichi/issues/6027 | @ailzhang | | | |
 | https://forum.taichi.graphics/t/topic/3074 | @turbo0628 | | | |
 ***
