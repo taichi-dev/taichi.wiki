@@ -1,3 +1,21 @@
+# Week of 2022/09/30
+### Action Item for this week
+
+| Task         | Assignee       | Status        | Action       | Note         |
+| :---         |     :---:      |    :---:      | :---         | :---         |
+| https://github.com/taichi-dev/taichi/issues/6133 | @jim19930609 | | | |
+| https://github.com/taichi-dev/taichi/issues/6159 | @jim19930609 | | | |
+| https://github.com/taichi-dev/taichi/issues/6179 | @lin-hitonami | | | |
+| https://github.com/taichi-dev/taichi/issues/6183 | @neozhaoliang | | | |
+| https://github.com/taichi-dev/taichi/issues/6186 | @strongoier | | | |
+| https://github.com/taichi-dev/taichi/issues/6196 | @erizmr | | | |
+| https://github.com/taichi-dev/taichi/issues/6205 | @ailzhang | | | |
+| https://forum.taichi.graphics/t/topic/3148 | @strongoier | | | |
+| https://forum.taichi.graphics/t/topic/3136 | @erizmr | done | | |
+| https://forum.taichi.graphics/t/topic/3163 | @erizmr | done| | |
+| https://forum.taichi.graphics/t/topic/3134 | @erizmr | done| | |
+***
+
 # Week of 2022/09/23
 ### Action Item for this week
 
