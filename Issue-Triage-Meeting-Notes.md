@@ -3,16 +3,16 @@
 
 | Task         | Assignee       | Status        | Action       | Note         |
 | :---         |     :---:      |    :---:      | :---         | :---         |
-| Update doc for fastgui | @neozhaoliang @Vissidarte-Herman | | | |
-| https://github.com/taichi-dev/taichi/issues/5974 | @neozhaoliang | | | |
-| https://github.com/taichi-dev/taichi/issues/6037 | @PENGUINLIONG | | | |
-| https://github.com/taichi-dev/taichi/issues/6122 | @PENGUINLIONG | | | |
-| https://github.com/taichi-dev/taichi/issues/6133 | @jim19930609 | | | |
-| https://github.com/taichi-dev/taichi/issues/6144 | @feisuzhu | | | |
-| https://github.com/taichi-dev/taichi/issues/6107 | @Morki | | | |
+| Update doc for fastgui | @neozhaoliang @Vissidarte-Herman | done | | |
+| https://github.com/taichi-dev/taichi/issues/5974 | @neozhaoliang | replied| | |
+| https://github.com/taichi-dev/taichi/issues/6037 | @PENGUINLIONG | backlog | | |
+| https://github.com/taichi-dev/taichi/issues/6122 | @PENGUINLIONG | backlog | | |
+| https://github.com/taichi-dev/taichi/issues/6133 | @jim19930609 | TODO | | |
+| https://github.com/taichi-dev/taichi/issues/6144 | @feisuzhu | backlog| | |
+| https://github.com/taichi-dev/taichi/issues/6107 | @Morki | done | | |
 | Vulkan perf regression on Cornell Box example | @turbo0628 | | Investigate | |
-| https://github.com/taichi-dev/taichi/issues/6027 | @ailzhang | | | |
-| https://forum.taichi.graphics/t/topic/3074 | @turbo0628 | | | |
+| https://github.com/taichi-dev/taichi/issues/6027 | @ailzhang | backlog | | |
+| https://forum.taichi.graphics/t/topic/3074 | @turbo0628 | done| | |
 ***
 
 # Template 
