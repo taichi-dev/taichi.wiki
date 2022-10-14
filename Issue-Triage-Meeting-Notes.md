@@ -9,7 +9,7 @@
 | https://github.com/taichi-dev/taichi/issues/6183 | @neozhaoliang | | | |
 | https://github.com/taichi-dev/taichi/issues/6186 | @strongoier | | | |
 | https://github.com/taichi-dev/taichi/issues/6196 | @erizmr | | | |
-| https://github.com/taichi-dev/taichi/issues/6205 | @ailzhang | | | |
+| https://github.com/taichi-dev/taichi/issues/6205 | @FantasyVR | done | Reply | |
 | https://forum.taichi.graphics/t/topic/3148 | @strongoier | | | |
 | https://forum.taichi.graphics/t/topic/3136 | @erizmr | done | | |
 | https://forum.taichi.graphics/t/topic/3163 | @erizmr | done| | |
