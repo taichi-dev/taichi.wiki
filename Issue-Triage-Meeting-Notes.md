@@ -16,7 +16,8 @@
 | https://github.com/taichi-dev/taichi/issues/6305| @ailzhang| todo|  | |
 | https://github.com/taichi-dev/taichi/issues/6318 | @strongoier| todo| | |
 | https://github.com/taichi-dev/taichi/issues/6320 | @PENGUINLIONG| todo|  | |
-| https://forum.taichi-lang.cn/t/topic/3246/3 | @ailzhang| todo|  | |
+| https://forum.taichi-lang.cn/t/topic/3246 | @ailzhang| todo|  | |
+| https://forum.taichi-lang.cn/t/topic/3260 | @FantansyVR| done| Create an issue [#6365]([https://github.com/taichi-dev/taichi/issues/6365] ) | |
 ***
 
 
