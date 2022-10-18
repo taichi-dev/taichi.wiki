@@ -68,12 +68,6 @@
 - **Note**:       Blank by default, any information that you think it's helpful to the task owner. 
 -->
 
-### Action Items from last week
-| Task         | Assignee       | Status        | Action       | Note         |
-| :---         |     :---:      |    :---:      | :---         | :---         |
-| | | | | |
-| | | | | |
-
 ### Action Item for this week
 
 | Task         | Assignee       | Status        | Action       | Note         |
