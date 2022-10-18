@@ -31,7 +31,7 @@
 | https://github.com/taichi-dev/taichi/issues/6179 | @lin-hitonami | | | |
 | https://github.com/taichi-dev/taichi/issues/6183 | @neozhaoliang | | | |
 | https://github.com/taichi-dev/taichi/issues/6186 | @strongoier | done | | |
-| https://github.com/taichi-dev/taichi/issues/6196 | @erizmr | | | |
+| https://github.com/taichi-dev/taichi/issues/6196 | @erizmr | done | Reply | |
 | https://github.com/taichi-dev/taichi/issues/6205 | @FantasyVR | done | Reply | |
 | https://forum.taichi.graphics/t/topic/3148 | @strongoier | done | | |
 | https://forum.taichi.graphics/t/topic/3136 | @erizmr | done | | |
