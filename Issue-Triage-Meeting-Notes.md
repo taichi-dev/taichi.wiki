@@ -16,6 +16,7 @@
 | https://github.com/taichi-dev/taichi/issues/6305| @ailzhang| todo|  | |
 | https://github.com/taichi-dev/taichi/issues/6318 | @strongoier| todo| | |
 | https://github.com/taichi-dev/taichi/issues/6320 | @PENGUINLIONG| todo|  | |
+| https://forum.taichi-lang.cn/t/topic/3246/3 | @ailzhang| todo|  | |
 ***
 
 
