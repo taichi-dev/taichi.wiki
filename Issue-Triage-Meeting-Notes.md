@@ -1,3 +1,25 @@
+# Week of 2022/10/14
+### Action Item for this week
+
+| Task         | Assignee       | Status        | Action       | Note         |
+| :---         |     :---:      |    :---:      | :---         | :---         |
+| https://github.com/taichi-dev/taichi/issues/6217 | @strongoier| todo | | |
+| https://github.com/taichi-dev/taichi/issues/6222| @FantasyVR| done| Reply| |
+| https://github.com/taichi-dev/taichi/issues/6230 | @yuanming-hu | todo | | |
+| https://github.com/taichi-dev/taichi/issues/6258| @strongoier| todo | | |
+| https://github.com/taichi-dev/taichi/issues/6281 | @neozhaoliang| todo | | |
+| https://github.com/taichi-dev/taichi/issues/6282 | @PENGUINLIONG| done | | |
+| https://github.com/taichi-dev/taichi/issues/6283 | @neozhaoliang| backlog|  | |
+| https://github.com/taichi-dev/taichi/issues/6288 | @PENGUINLIONG| in progress| | |
+| https://github.com/taichi-dev/taichi/issues/6295 | @strongoier| todo|  | |
+| https://github.com/taichi-dev/taichi/issues/6299 | @PENGUINLIONG| backlog| | |
+| https://github.com/taichi-dev/taichi/issues/6305| @ailzhang| todo|  | |
+| https://github.com/taichi-dev/taichi/issues/6318 | @strongoier| todo| | |
+| https://github.com/taichi-dev/taichi/issues/6320 | @PENGUINLIONG| todo|  | |
+***
+
+
+
 # Week of 2022/09/30
 ### Action Item for this week
 
