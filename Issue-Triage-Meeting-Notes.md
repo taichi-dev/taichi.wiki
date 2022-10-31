@@ -1,3 +1,23 @@
+# Week of 2022/10/28
+### Action Item for this week
+
+| Task         | Assignee       | Status        | Action       | Note         |
+| :---         |     :---:      |    :---:      | :---         | :---         |
+| https://github.com/taichi-dev/taichi/issues/6426 | @strongoier| todo | | |
+| https://github.com/taichi-dev/taichi/issues/6404 | @neozhaoliang @ailzhang @lin-hitonami | todo | | |
+| https://github.com/taichi-dev/taichi/issues/6423 | @lin-hitonami | todo | | |
+| https://github.com/taichi-dev/taichi/issues/6461 | @PENGUINLIONG| todo | | |
+| https://github.com/taichi-dev/taichi/issues/6437 | @jim19930609 | todo | | |
+| https://github.com/taichi-dev/taichi/issues/6448 | @jim19930609 | todo | | |
+| https://github.com/taichi-dev/taichi/issues/6405 | @turbo0628  | todo | | |
+| https://github.com/taichi-dev/taichi/issues/6451 | @Morcki   | todo | | |
+| https://github.com/taichi-dev/taichi/issues/6450 | @feisuzhu    | todo | | |
+| https://forum.taichi-lang.cn/t/topic/3411 | @ailzhang| todo |  | |
+| https://forum.taichi-lang.cn/t/topic/3404 | @Morcki | todo |  | |
+| https://forum.taichi-lang.cn/t/topic/3418 | @turbo0628 | done |  | |
+***
+
+
 # Week of 2022/10/14
 ### Action Item for this week
 
