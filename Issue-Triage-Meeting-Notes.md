@@ -5,7 +5,7 @@
 | :---         |     :---:      |    :---:      | :---         | :---         |
 | https://github.com/taichi-dev/taichi/issues/6426 | @strongoier| todo | | |
 | https://github.com/taichi-dev/taichi/issues/6404 | @neozhaoliang @ailzhang @lin-hitonami | todo | | |
-| https://github.com/taichi-dev/taichi/issues/6423 | @lin-hitonami | todo | | |
+| https://github.com/taichi-dev/taichi/issues/6423 | @lin-hitonami | done | | |
 | https://github.com/taichi-dev/taichi/issues/6461 | @PENGUINLIONG| todo | | |
 | https://github.com/taichi-dev/taichi/issues/6437 | @jim19930609 | todo | | |
 | https://github.com/taichi-dev/taichi/issues/6448 | @jim19930609 | todo | | |
