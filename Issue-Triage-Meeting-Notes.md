@@ -9,7 +9,7 @@
 | https://github.com/taichi-dev/taichi/issues/6461 | @PENGUINLIONG| todo | | |
 | https://github.com/taichi-dev/taichi/issues/6437 | @jim19930609 | todo | | |
 | https://github.com/taichi-dev/taichi/issues/6448 | @jim19930609 | todo | | |
-| https://github.com/taichi-dev/taichi/issues/6405 | @turbo0628  | todo | | |
+| https://github.com/taichi-dev/taichi/issues/6405 | @turbo0628  | done? | | |
 | https://github.com/taichi-dev/taichi/issues/6451 | @Morcki   | todo | | |
 | https://github.com/taichi-dev/taichi/issues/6450 | @feisuzhu    | todo | | |
 | https://forum.taichi-lang.cn/t/topic/3411 | @ailzhang| todo |  | |
