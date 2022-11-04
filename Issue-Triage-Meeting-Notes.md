@@ -3,18 +3,18 @@
 
 | Task         | Assignee       | Status        | Action       | Note         |
 | :---         |     :---:      |    :---:      | :---         | :---         |
-| https://github.com/taichi-dev/taichi/issues/6426 | @strongoier| todo | | |
-| https://github.com/taichi-dev/taichi/issues/6404 | @neozhaoliang @ailzhang @lin-hitonami | todo | | |
-| https://github.com/taichi-dev/taichi/issues/6423 | @lin-hitonami | done | | |
-| https://github.com/taichi-dev/taichi/issues/6461 | @PENGUINLIONG| todo | | |
-| https://github.com/taichi-dev/taichi/issues/6437 | @jim19930609 | todo | | |
-| https://github.com/taichi-dev/taichi/issues/6448 | @jim19930609 | todo | | |
+| [type precision warning #6426](https://github.com/taichi-dev/taichi/issues/6426) | @strongoier| todo | | |
+| [Any plan for improving type hint #6404](https://github.com/taichi-dev/taichi/issues/6404) | @neozhaoliang @ailzhang @lin-hitonami | todo | | |
+| [Deprecation warnings are by default suppressed #6423](https://github.com/taichi-dev/taichi/issues/6423) | @lin-hitonami | done | | |
+| [Large (> 2**30) range for fails on Vulkan backend #6461](https://github.com/taichi-dev/taichi/issues/6461) | @PENGUINLIONG| todo | | |
+| [Taichi version bump automation does not work correctly #6437](https://github.com/taichi-dev/taichi/issues/6437) | @jim19930609 | todo | | |
+| [Memory leaks in Taichi AOT runtime (GFX/Vulkan) #6448](https://github.com/taichi-dev/taichi/issues/6448) | @jim19930609 | todo | | |
 | [Benckmark on a simple image processing task, much slower than cpp version, how to improve please? #6405](https://github.com/taichi-dev/taichi/issues/6405) | @turbo0628  | done? | | |
-| https://github.com/taichi-dev/taichi/issues/6451 | @Morcki   | todo | | |
-| https://github.com/taichi-dev/taichi/issues/6450 | @feisuzhu    | todo | | |
-| https://forum.taichi-lang.cn/t/topic/3411 | @ailzhang| todo |  | |
-| https://forum.taichi-lang.cn/t/topic/3404 | @Morcki | todo |  | |
-| https://forum.taichi-lang.cn/t/topic/3418 | @turbo0628 | done |  | |
+| [GGUI breaks on Mac #6451](https://github.com/taichi-dev/taichi/issues/6451) | @Morcki   | todo | | |
+| [Cpp test is skipped on windows CI jobs #6450](https://github.com/taichi-dev/taichi/issues/6450) | @feisuzhu    | todo | | |
+| [自动微分过程中，为什么某个变量+=一个0向量之后能grad出来，没有这个步骤却grad不出来](https://forum.taichi-lang.cn/t/topic/3411) | @ailzhang| todo |  | |
+| [GGUI读和播放动画序列问题](https://forum.taichi-lang.cn/t/topic/3404) | @Morcki | done |  | |
+| [并行循环之间同步吗，类似__syncthreads，glMemoryBarrier](https://forum.taichi-lang.cn/t/topic/3418) | @turbo0628 | done |  | |
 ***
 
 
