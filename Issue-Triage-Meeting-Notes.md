@@ -7,11 +7,11 @@ https://github.com/taichi-dev/taichi/issues/6404 | @neozhaoliang | Todo |   | �
 https://github.com/taichi-dev/taichi/issues/6461 | @PENGUINLIONG | Todo |   |  
 https://github.com/taichi-dev/taichi/issues/6437 | @jim19930609 | Todo |   |  
 https://github.com/taichi-dev/taichi/issues/6448 | @jim19930609 | Todo |   |  
-https://github.com/taichi-dev/taichi/issues/6451 | @Morcki | Todo |   |  
+https://github.com/taichi-dev/taichi/issues/6451 | @Morcki | Done |   |  
 https://github.com/taichi-dev/taichi/issues/6450 | @feisuzhu | Todo |   |  
-https://github.com/taichi-dev/taichi/issues/6481 | @Morchi | Todo |   |  
+https://github.com/taichi-dev/taichi/issues/6481 | @Morchi | Done |   |  
 https://github.com/taichi-dev/taichi/issues/6514 | @ailzhang | Todo |   |  
-https://github.com/taichi-dev/taichi/issues/6518 | @jim19930609 | Todo |   |  
+https://github.com/taichi-dev/taichi/issues/6518 | @jim19930609 | Done |   |  
 ***
 
 
