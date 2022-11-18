@@ -11,7 +11,7 @@ https://github.com/taichi-dev/taichi/issues/6610 | @ailzhang | Todo |   |  
 https://github.com/taichi-dev/taichi/issues/6615 | @FantasyVR | Todo |   |  
 https://github.com/taichi-dev/taichi/issues/6652 | @strongoier | Todo |   |  
 https://github.com/taichi-dev/taichi/issues/6653 | @PENGUINLIONG | Todo |   |  
-https://forum.taichi-lang.cn/t/topic/3411 | @erizmr | Todo |   |  
+https://forum.taichi-lang.cn/t/topic/3411 | @erizmr | In Progress |   |  
 https://forum.taichi-lang.cn/t/topic/3494 | @PENGUINLIONG | Todo |   |  
 https://forum.taichi-lang.cn/t/topic/3566 | @lin-hitonami @neozhaoliang | Todo |   |  
 https://forum.taichi-lang.cn/t/topic/3547 | @lin-hitonami | Todo |   |  
