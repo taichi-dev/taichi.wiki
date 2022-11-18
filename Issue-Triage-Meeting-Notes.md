@@ -1,3 +1,24 @@
+# Week of 2022/11/18
+### Action Item for this week
+| Task         | Assignee       | Status        | Action       | Note         |
+| :---         |     :---:      |    :---:      | :---         | :---         |
+https://github.com/taichi-dev/taichi/issues/6448 | @jim19930609 | In Progress |   |  
+https://github.com/taichi-dev/taichi/issues/6547 | @jim19930609 | Todo |   |  
+https://github.com/taichi-dev/taichi/issues/6566 | @jim19930609 | Todo |   |  
+https://github.com/taichi-dev/taichi/issues/6591 | @ailzhang | Todo |   |  
+https://github.com/taichi-dev/taichi/issues/6593 | @PGZXB | Todo |   |  
+https://github.com/taichi-dev/taichi/issues/6610 | @ailzhang | Todo |   |  
+https://github.com/taichi-dev/taichi/issues/6615 | @FantasyVR | Todo |   |  
+https://github.com/taichi-dev/taichi/issues/6652 | @strongoier | Todo |   |  
+https://github.com/taichi-dev/taichi/issues/6653 | @PENGUINLIONG | Todo |   |  
+https://forum.taichi-lang.cn/t/topic/3411 | @erizmr | Todo |   |  
+https://forum.taichi-lang.cn/t/topic/3494 | @PENGUINLIONG | Todo |   |  
+https://forum.taichi-lang.cn/t/topic/3566 | @lin-hitonami @neozhaoliang | Todo |   |  
+https://forum.taichi-lang.cn/t/topic/3547 | @lin-hitonami | Todo |   |  
+https://forum.taichi-lang.cn/t/topic/3532 | @ailzhang | Todo |   |  
+FAQ about fast math | @neozhaoliang | Todo |
+***
+
 # Week of 2022/11/11
 ### Action Item for this week
 | Task         | Assignee       | Status        | Action       | Note         |
