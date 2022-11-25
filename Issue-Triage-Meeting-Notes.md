@@ -15,7 +15,7 @@ https://forum.taichi-lang.cn/t/topic/3411 | @erizmr | [In Progress](https://gith
 https://forum.taichi-lang.cn/t/topic/3494 | @PENGUINLIONG | Todo |   |  
 https://forum.taichi-lang.cn/t/topic/3566 | @lin-hitonami @neozhaoliang | Todo |   |  
 https://forum.taichi-lang.cn/t/topic/3547 | @lin-hitonami | Todo |   |  
-https://forum.taichi-lang.cn/t/topic/3532 | @ailzhang | Todo |   |  
+https://forum.taichi-lang.cn/t/topic/3532 | @ailzhang | Done | replied  |  
 FAQ about fast math | @neozhaoliang | Todo |
 ***
 
