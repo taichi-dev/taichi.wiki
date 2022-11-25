@@ -4,7 +4,7 @@
 | :---         |     :---:      |    :---:      | :---         | :---         |
 https://github.com/taichi-dev/taichi/issues/6448 | @jim19930609 | In Progress |   |  
 https://github.com/taichi-dev/taichi/issues/6547 | @jim19930609 | Todo |   |  
-https://github.com/taichi-dev/taichi/issues/6566 | @jim19930609 | Todo |   |  
+https://github.com/taichi-dev/taichi/issues/6566 | @jim19930609 | Done | replied  |  
 https://github.com/taichi-dev/taichi/issues/6591 | @ailzhang | Todo |   |  
 https://github.com/taichi-dev/taichi/issues/6593 | @PGZXB | Todo |   |  
 https://github.com/taichi-dev/taichi/issues/6610 | @ailzhang | Todo |   |  
