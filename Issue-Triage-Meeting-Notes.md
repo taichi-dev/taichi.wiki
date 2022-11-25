@@ -8,7 +8,7 @@ https://github.com/taichi-dev/taichi/issues/6566 | @jim19930609 | Done | replied
 https://github.com/taichi-dev/taichi/issues/6591 | @ailzhang | Done | replied, will followup with RFC  |  
 https://github.com/taichi-dev/taichi/issues/6593 | @PGZXB @lin-hitonami | Done |   |  
 https://github.com/taichi-dev/taichi/issues/6610 | @ailzhang | Done | replied  |  
-https://github.com/taichi-dev/taichi/issues/6615 | @FantasyVR | Todo |   |  
+https://github.com/taichi-dev/taichi/issues/6615 | @FantasyVR | Todo | related issue: [#6731](https://github.com/taichi-dev/taichi/issues/6731)  |  
 https://github.com/taichi-dev/taichi/issues/6652 | @strongoier | Todo |   |  
 https://github.com/taichi-dev/taichi/issues/6653 | @PENGUINLIONG | Todo |   |  
 https://forum.taichi-lang.cn/t/topic/3411 | @erizmr | Done | Fixed by [#6662](https://github.com/taichi-dev/taichi/pull/6662)  |  
