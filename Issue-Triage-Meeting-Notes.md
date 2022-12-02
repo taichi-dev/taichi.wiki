@@ -12,7 +12,7 @@ https://github.com/taichi-dev/taichi/issues/6729 | @neozhaoliang | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6730 | @ailzhang @PENGUINLIONG | Done |   |
 https://github.com/taichi-dev/taichi/issues/6731 | @lin-hitonami | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6733 | @erizmr | Todo |   |
-https://forum.taichi-lang.cn/t/topic/3494 | @ailzhang | Todo | Reply |
+https://forum.taichi-lang.cn/t/topic/3494 | @ailzhang @FantasyVR | Done | Reply |
 https://forum.taichi-lang.cn/t/topic/3566 | @ailzhang | Todo | Reply |
 https://forum.taichi-lang.cn/t/pbf2d/1423 | @erizmr | Todo | Reply |
 ***
