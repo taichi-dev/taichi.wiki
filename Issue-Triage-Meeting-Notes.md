@@ -8,8 +8,8 @@ https://github.com/taichi-dev/taichi/issues/6674 | @PENGUINLIONG | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6684 | @neozhaoliang | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6725 | @ailzhang  | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6727 | @jim19930609 | Todo |   |
-https://github.com/taichi-dev/taichi/issues/6729 | @ailzhang | Todo |   |
-https://github.com/taichi-dev/taichi/issues/6730 | @ailzhang @PENGUINLIONG | Todo |   |
+https://github.com/taichi-dev/taichi/issues/6729 | @neozhaoliang | Todo |   |
+https://github.com/taichi-dev/taichi/issues/6730 | @ailzhang @PENGUINLIONG | Done |   |
 https://github.com/taichi-dev/taichi/issues/6731 | @lin-hitonami | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6733 | @erizmr | Todo |   |
 https://forum.taichi-lang.cn/t/topic/3494 | @ailzhang | Todo | Reply |
