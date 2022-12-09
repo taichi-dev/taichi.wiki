@@ -12,7 +12,7 @@ https://github.com/taichi-dev/taichi/issues/6744 | @PENGUINLIONG | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6751 | @feisuzhu | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6758 | @strongoier | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6768 | @ailzhang | Todo |   |
-https://github.com/taichi-dev/taichi/issues/6771 | @turbo0628 | |   |
+https://github.com/taichi-dev/taichi/issues/6771 | @turbo0628 | InProgress|   |
 # Week of 2022/11/25
 ### Action Item for this week
 | Task         | Assignee       | Status        | Action       | Note         |
