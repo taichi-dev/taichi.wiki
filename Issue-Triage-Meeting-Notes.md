@@ -2,7 +2,7 @@
 ### Action Item for this week
 | Task         | Assignee       | Status        | Action       | Note         |
 | :---         |     :---:      |    :---:      | :---         | :---         |
-https://github.com/taichi-dev/taichi/issues/6663 | @lin-hitonami @strongoier | Todo |   |
+https://github.com/taichi-dev/taichi/issues/6663 | @lin-hitonami @strongoier | Done |   |
 https://github.com/taichi-dev/taichi/issues/6672 | @ailzhang | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6674 | @PENGUINLIONG | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6684 | @neozhaoliang | Todo |   |
@@ -28,7 +28,7 @@ https://github.com/taichi-dev/taichi/issues/6591 | @ailzhang | Done | replied, w
 https://github.com/taichi-dev/taichi/issues/6593 | @PGZXB @lin-hitonami | Done |   |  
 https://github.com/taichi-dev/taichi/issues/6610 | @ailzhang | Done | replied  |  
 https://github.com/taichi-dev/taichi/issues/6615 | @FantasyVR | Todo | related issue: [#6731](https://github.com/taichi-dev/taichi/issues/6731)  |  
-https://github.com/taichi-dev/taichi/issues/6652 | @strongoier | Todo |   |  
+https://github.com/taichi-dev/taichi/issues/6652 | @strongoier | Done |   |  
 https://github.com/taichi-dev/taichi/issues/6653 | @PENGUINLIONG | Todo |   |  
 https://forum.taichi-lang.cn/t/topic/3411 | @erizmr | Done | Fixed by [#6662](https://github.com/taichi-dev/taichi/pull/6662)  |  
 https://forum.taichi-lang.cn/t/topic/3494 | @PENGUINLIONG | Todo |   |  
