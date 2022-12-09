@@ -90,18 +90,18 @@ https://github.com/taichi-dev/taichi/issues/6518 | @jim19930609 | Done |   |  
 
 | Task         | Assignee       | Status        | Action       | Note         |
 | :---         |     :---:      |    :---:      | :---         | :---         |
-| https://github.com/taichi-dev/taichi/issues/6217 | @strongoier| todo | | |
+| https://github.com/taichi-dev/taichi/issues/6217 | @strongoier| done | | |
 | https://github.com/taichi-dev/taichi/issues/6222| @FantasyVR| done| Reply| |
 | https://github.com/taichi-dev/taichi/issues/6230 | @yuanming-hu | todo | | |
-| https://github.com/taichi-dev/taichi/issues/6258| @strongoier| todo | | |
+| https://github.com/taichi-dev/taichi/issues/6258| @strongoier| done | | |
 | https://github.com/taichi-dev/taichi/issues/6281 | @neozhaoliang| todo | | |
 | https://github.com/taichi-dev/taichi/issues/6282 | @PENGUINLIONG| done | | |
 | https://github.com/taichi-dev/taichi/issues/6283 | @neozhaoliang| backlog|  | |
 | https://github.com/taichi-dev/taichi/issues/6288 | @PENGUINLIONG| in progress| | |
-| https://github.com/taichi-dev/taichi/issues/6295 | @strongoier| todo|  | |
+| https://github.com/taichi-dev/taichi/issues/6295 | @strongoier| done|  | |
 | https://github.com/taichi-dev/taichi/issues/6299 | @PENGUINLIONG| backlog| | |
 | https://github.com/taichi-dev/taichi/issues/6305| @ailzhang| done|  | |
-| https://github.com/taichi-dev/taichi/issues/6318 | @strongoier| todo| | |
+| https://github.com/taichi-dev/taichi/issues/6318 | @strongoier| done| | |
 | https://github.com/taichi-dev/taichi/issues/6320 | @PENGUINLIONG| todo|  | |
 | https://forum.taichi-lang.cn/t/topic/3246 | @ailzhang| done |  | |
 | https://forum.taichi-lang.cn/t/topic/3260 | @FantansyVR| done| Create an issue [#6365]([https://github.com/taichi-dev/taichi/issues/6365] ) | |
