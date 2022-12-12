@@ -7,7 +7,7 @@ https://github.com/taichi-dev/taichi/issues/6674 | @PENGUINLIONG | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6684 | @PENGUINLIONG | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6727 | @jim19930609 | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6731 | @lin-hitonami | Todo |   |
-https://github.com/taichi-dev/taichi/issues/6733 | @erizmr | Todo |   |
+https://github.com/taichi-dev/taichi/issues/6733 | @erizmr | InProgress |   |
 https://github.com/taichi-dev/taichi/issues/6744 | @PENGUINLIONG | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6751 | @feisuzhu | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6758 | @strongoier | InProgress |   |
