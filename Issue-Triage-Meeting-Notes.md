@@ -1,3 +1,17 @@
+# Week of 2022/12/09
+### Action Item for this week
+| Task         | Assignee       | Status        | Action       | Note         |
+| :---         |     :---:      |    :---:      | :---         | :---         |
+https://github.com/taichi-dev/taichi/issues/6803 | @PENGUINLIONG @lin-hitonami | Todo |   |
+https://github.com/taichi-dev/taichi/issues/6807 | @jim19930609 | Todo |   |
+https://github.com/taichi-dev/taichi/issues/6838 | @jim19930609 | Todo |   |
+https://github.com/taichi-dev/taichi/issues/6841 | @neozhaoliang | Done |   |
+https://github.com/taichi-dev/taichi/issues/6844 | @ailzhang @lin-hitonami | Todo |   |
+https://forum.taichi-lang.cn/t/topic/3687| @turbo0628 | Done |   |
+https://forum.taichi-lang.cn/t/topic/3660 | @PENGUINLIONG | Done |   |
+https://forum.taichi-lang.cn/t/topic/3566 | @turbo0628 | Todo |   |
+
+
 # Week of 2022/12/02
 ### Action Item for this week
 | Task         | Assignee       | Status        | Action       | Note         |
