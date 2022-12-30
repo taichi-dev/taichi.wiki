@@ -1,3 +1,11 @@
+# Week of 2022/12/30
+### Action Item for this week
+| Task         | Assignee       | Status        | Action       | Note         |
+| :---         |     :---:      |    :---:      | :---         | :---         |
+https://github.com/taichi-dev/taichi/issues/6957 | @turbo0628 |  | | 
+https://github.com/taichi-dev/taichi/issues/6978 | @strongoier |  | | 
+https://github.com/taichi-dev/taichi/issues/6989 | @ailzhang |  | | 
+
 # Week of 2022/12/23
 ### Action Item for this week
 | Task         | Assignee       | Status        | Action       | Note         |
