@@ -1,3 +1,16 @@
+# Week of 2022/01/06
+### Action Item for this week
+| Task         | Assignee       | Status        | Action       | Note         |
+| :---         |     :---:      |    :---:      | :---         | :---         |
+https://github.com/taichi-dev/taichi/issues/7061 | @jim19930609 |  | | 
+https://github.com/taichi-dev/taichi/issues/6067 | @strongoier |  | | 
+https://github.com/taichi-dev/taichi/issues/7070 | @feisuzhu |  | | 
+https://github.com/taichi-dev/taichi/issues/7080 | @FantasyVR |  | | 
+https://forum.taichi-lang.cn/t/topic/3759  | @erizmr |  | | 
+https://forum.taichi-lang.cn/t/topic/3772  | @lin-hitonami |  | | 
+https://forum.taichi-lang.cn/t/topic/3784  | @neozhaoliang |  | | 
+
+
 # Week of 2022/12/30
 ### Action Item for this week
 | Task         | Assignee       | Status        | Action       | Note         |
