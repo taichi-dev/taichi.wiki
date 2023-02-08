@@ -20,6 +20,7 @@ https://github.com/taichi-dev/taichi/issues/7274 | @ailzhang |  | |
 https://github.com/taichi-dev/taichi/issues/7276 | @PENGUINLIONG |  | | 
 https://github.com/taichi-dev/taichi/issues/7290  | @strongoier |  | | 
 https://forum.taichi-lang.cn/t/topic/3832 | @ailzhang |  | | 
+https://github.com/taichi-dev/taichi/issues/5944 | @jim19930609 |  | | 
 
 # Week of 2022/01/20
 ### Action Item for this week
