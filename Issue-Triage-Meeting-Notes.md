@@ -12,7 +12,7 @@ https://github.com/taichi-dev/taichi/issues/7244 | @PENGUINLIONG |  | |
 https://github.com/taichi-dev/taichi/issues/7245 | @lin-hitonami |  | | 
 https://github.com/taichi-dev/taichi/issues/7256 | @bobcao3 @turbo0628 |  | | 
 https://github.com/taichi-dev/taichi/issues/7258 | @jim19930609 |  | | 
-https://github.com/taichi-dev/taichi/issues/7263 | @lin-hitonami |  | | 
+https://github.com/taichi-dev/taichi/issues/7263 | @lin-hitonami | Done | | 
 https://github.com/taichi-dev/taichi/issues/7264 | @bobcao3 |  | | 
 https://github.com/taichi-dev/taichi/issues/7269 | @feisuzhu |  | | 
 https://github.com/taichi-dev/taichi/issues/7272 | @neozhaoliang |  | | 
