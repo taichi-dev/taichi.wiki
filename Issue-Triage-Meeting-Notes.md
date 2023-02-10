@@ -19,7 +19,7 @@ https://github.com/taichi-dev/taichi/issues/7272 | @neozhaoliang | Done | |
 https://github.com/taichi-dev/taichi/issues/7274 | @ailzhang |  | | 
 https://github.com/taichi-dev/taichi/issues/7276 | @PENGUINLIONG |  | | 
 https://github.com/taichi-dev/taichi/issues/7290  | @strongoier | Done | | 
-https://forum.taichi-lang.cn/t/topic/3832 | @ailzhang |  | | 
+https://forum.taichi-lang.cn/t/topic/3832 | @strongoier | Done | | 
 https://github.com/taichi-dev/taichi/issues/5944 | @jim19930609 |  | | 
 
 # Week of 2022/01/20
