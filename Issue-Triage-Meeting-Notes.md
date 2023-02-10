@@ -15,7 +15,7 @@ https://github.com/taichi-dev/taichi/issues/7258 | @jim19930609 |  | |
 https://github.com/taichi-dev/taichi/issues/7263 | @lin-hitonami | Done | | 
 https://github.com/taichi-dev/taichi/issues/7264 | @bobcao3 |  | | 
 https://github.com/taichi-dev/taichi/issues/7269 | @feisuzhu |  | | 
-https://github.com/taichi-dev/taichi/issues/7272 | @neozhaoliang |  | | 
+https://github.com/taichi-dev/taichi/issues/7272 | @neozhaoliang | Done | | 
 https://github.com/taichi-dev/taichi/issues/7274 | @ailzhang |  | | 
 https://github.com/taichi-dev/taichi/issues/7276 | @PENGUINLIONG |  | | 
 https://github.com/taichi-dev/taichi/issues/7290  | @strongoier |  | | 
