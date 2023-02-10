@@ -1,3 +1,23 @@
+# Week of 2022/02/10
+### Action Item for this week
+| Task         | Assignee       | Status        | Action       | Note         |
+| :---         |     :---:      |    :---:      | :---         | :---         |
+https://forum.taichi-lang.cn/t/topic/1584/18  | @FantasyVR |  | | 
+https://forum.taichi-lang.cn/t/topic/3850 | @ailzhang  |  | | 
+https://forum.taichi-lang.cn/t/topic/3884  | @ailzhang |  | | 
+https://github.com/taichi-dev/taichi/issues/5944 | @ailzhang |  | | 
+https://github.com/taichi-dev/taichi/issues/6581 | @neozhaoliang |  | | 
+https://github.com/taichi-dev/taichi/issues/7242 | @bobcao3 |  | | 
+https://github.com/taichi-dev/taichi/issues/7258 | @jim19930609 |  | | 
+https://github.com/taichi-dev/taichi/issues/7264 | @bobcao3 |  | | 
+https://github.com/taichi-dev/taichi/issues/7274 | @ailzhang |  | | 
+https://github.com/taichi-dev/taichi/issues/7296 | @lin-hitonami |  | | 
+https://github.com/taichi-dev/taichi/issues/7300 | @jim19930609 |  | | 
+https://github.com/taichi-dev/taichi/issues/7307 | @jim19930609 |  | | 
+https://github.com/taichi-dev/taichi/issues/7324 | @ailzhang @lin-hitonami |  | | 
+https://github.com/taichi-dev/taichi/issues/7334 | @strongoier |  | | 
+https://github.com/taichi-dev/taichi/issues/7335 | @neozhaoliang | Done | | 
+
 # Week of 2022/02/03
 ### Action Item for this week
 | Task         | Assignee       | Status        | Action       | Note         |
