@@ -9,7 +9,7 @@ https://github.com/taichi-dev/taichi/issues/5944 | @ailzhang |  | |
 https://github.com/taichi-dev/taichi/issues/6581 | @neozhaoliang |  | | 
 https://github.com/taichi-dev/taichi/issues/7242 | @bobcao3 |  | | 
 https://github.com/taichi-dev/taichi/issues/7258 | @jim19930609 |  | | 
-https://github.com/taichi-dev/taichi/issues/7264 | @bobcao3 |  | | 
+https://github.com/taichi-dev/taichi/issues/7264 | @bobcao3 | Done | | 
 https://github.com/taichi-dev/taichi/issues/7274 | @ailzhang |  | | 
 https://github.com/taichi-dev/taichi/issues/7296 | @lin-hitonami |  | | 
 https://github.com/taichi-dev/taichi/issues/7300 | @jim19930609 |  | | 
