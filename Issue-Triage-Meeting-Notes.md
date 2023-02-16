@@ -23,7 +23,7 @@ https://github.com/taichi-dev/taichi/issues/7335 | @neozhaoliang | Done | |
 | Task         | Assignee       | Status        | Action       | Note         |
 | :---         |     :---:      |    :---:      | :---         | :---         |
 https://forum.taichi-lang.cn/t/topic/3824  | @PENGUINLIONG |  | | 
-https://forum.taichi-lang.cn/t/topic/3832  | @strongoier |  | | 
+https://forum.taichi-lang.cn/t/topic/3832  | @strongoier | Done | | 
 https://github.com/taichi-dev/taichi/issues/7231 | @strongoier @ailzhang |  | | 
 https://github.com/taichi-dev/taichi/issues/7235 | @turbo0628 |  | | 
 https://github.com/taichi-dev/taichi/issues/7240 | @jim19930609 |  | | 
@@ -52,7 +52,7 @@ https://github.com/taichi-dev/taichi/issues/7182 | @yuanming-hu | done | |
 https://forum.taichi-lang.cn/t/topic/3824  | @PENGUINLIONG | done | | 
 https://forum.taichi-lang.cn/t/topic/3822  | @jim19930609 | done | | 
 https://forum.taichi-lang.cn/t/topic/3831  | @PENGUINLIONG |  | | 
-https://forum.taichi-lang.cn/t/topic/3832  | @strongoier |  | | 
+https://forum.taichi-lang.cn/t/topic/3832  | @strongoier | Done | | 
 
 
 
@@ -71,7 +71,7 @@ https://forum.taichi-lang.cn/t/topic/3772  | @lin-hitonami |  | |
 | Task         | Assignee       | Status        | Action       | Note         |
 | :---         |     :---:      |    :---:      | :---         | :---         |
 https://github.com/taichi-dev/taichi/issues/7061 | @jim19930609 |  | | 
-https://github.com/taichi-dev/taichi/issues/6067 | @strongoier |  | | 
+https://github.com/taichi-dev/taichi/issues/6067 | @strongoier | Done | | 
 https://github.com/taichi-dev/taichi/issues/7070 | @feisuzhu |  | | 
 https://github.com/taichi-dev/taichi/issues/7080 | @FantasyVR |  | | 
 https://forum.taichi-lang.cn/t/topic/3759  | @erizmr |  | | 
@@ -84,7 +84,7 @@ https://forum.taichi-lang.cn/t/topic/3784  | @neozhaoliang |  | |
 | Task         | Assignee       | Status        | Action       | Note         |
 | :---         |     :---:      |    :---:      | :---         | :---         |
 https://github.com/taichi-dev/taichi/issues/6957 | @turbo0628 |  | | 
-https://github.com/taichi-dev/taichi/issues/6978 | @strongoier |  | | 
+https://github.com/taichi-dev/taichi/issues/6978 | @strongoier | Done | | 
 https://github.com/taichi-dev/taichi/issues/6989 | @ailzhang |  | | 
 
 # Week of 2022/12/23
@@ -109,7 +109,7 @@ https://github.com/taichi-dev/taichi/issues/6807 | @jim19930609 | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6838 | @jim19930609 | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6844 | @ailzhang @lin-hitonami | Todo |   |
 https://forum.taichi-lang.cn/t/topic/3566 | @turbo0628 | Todo |   |
-https://github.com/taichi-dev/taichi/issues/6855 | @strongoier | Todo |   |
+https://github.com/taichi-dev/taichi/issues/6855 | @strongoier | Done |   |
 https://github.com/taichi-dev/taichi/issues/6877 | @PGZXB | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6884 | @neozhaoliang | Todo |   |
 https://github.com/taichi-dev/taichi/issues/6896 | @PENGUINLIONG | Todo |   |
