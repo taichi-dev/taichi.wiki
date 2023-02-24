@@ -11,13 +11,13 @@ https://github.com/taichi-dev/taichi/issues/7300|@jim19930609||
 https://github.com/taichi-dev/taichi/issues/7324|@ailzhang|DONE|
  
 https://github.com/taichi-dev/taichi/issues/7338|@neozhaoliang||
-https://github.com/taichi-dev/taichi/issues/7343|@strongoier||
+https://github.com/taichi-dev/taichi/issues/7343|@strongoier|DONE|
 https://github.com/taichi-dev/taichi/issues/7359|@jim19930609||
 https://github.com/taichi-dev/taichi/issues/7370|@neozhaoliang||
-https://github.com/taichi-dev/taichi/issues/7378|@erizmr||
-https://github.com/taichi-dev/taichi/issues/7381|||
+https://github.com/taichi-dev/taichi/issues/7378|@erizmr|INPROGRESS|
+https://github.com/taichi-dev/taichi/issues/7381|@PGZXB|INPROGRESS|
 https://forum.taichi-lang.cn/t/topic/3937|@FantacyVR||
-https://forum.taichi-lang.cn/t/topic/3933|@turbo0628||
+https://forum.taichi-lang.cn/t/topic/3933|@turbo0628|DONE|
 https://forum.taichi-lang.cn/t/topic/3899|@ailzhang||
 
 
