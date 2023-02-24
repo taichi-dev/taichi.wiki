@@ -2,7 +2,7 @@
 ### Action Item for this week
 | Task         | Assignee       | Status        | Action       | Note         |
 | :---         |     :---:      |    :---:      | :---         | :---         |
-https://forum.taichi-lang.cn/t/topic/1584/18  | @FantasyVR |  | | 
+https://forum.taichi-lang.cn/t/topic/1584/18  | @FantasyVR | Done | | 
 https://forum.taichi-lang.cn/t/topic/3850 | @ailzhang  | Done | | 
 https://forum.taichi-lang.cn/t/topic/3884  | @ailzhang | Done | | 
 https://github.com/taichi-dev/taichi/issues/5944 | @ailzhang |  | | 
