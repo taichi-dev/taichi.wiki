@@ -1,3 +1,17 @@
+# Week of 2022/02/24
+### Action Item for this week
+| Task         | Assignee       | Status        | Action       | Note         |
+| :---         |     :---:      |    :---:      | :---         | :---         |
+https://forum.taichi-lang.cn/t/topic/1584/18 |@FantasyVR|DONE|
+https://github.com/taichi-dev/taichi/issues/7242|@bobcao3||
+https://github.com/taichi-dev/taichi/issues/7258|@jim19930609||
+https://github.com/taichi-dev/taichi/issues/7274|@ailzhang|DONE|
+https://github.com/taichi-dev/taichi/issues/7296|@lin_hintonami||
+https://github.com/taichi-dev/taichi/issues/7300|@jim19930609||
+https://github.com/taichi-dev/taichi/issues/7370|@neozhaoliang||
+https://github.com/taichi-dev/taichi/issues/7385|@lin_hintonami||
+https://forum.taichi-lang.cn/t/topic/3899|@ailzhang||
+
 # Week of 2022/02/17
 ### Action Item for this week
 | Task         | Assignee       | Status        | Action       | Note         |
