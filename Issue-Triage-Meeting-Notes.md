@@ -15,7 +15,7 @@ https://github.com/taichi-dev/taichi/issues/7477 | @ailzhang|
 https://forum.taichi-lang.cn/t/topic/4018 | @erizmr| Done |
 https://forum.taichi-lang.cn/t/topic/4016 | @FantasyVR| Done|
 https://forum.taichi-lang.cn/t/topic/3994 | @jim19930609|
-https://forum.taichi-lang.cn/t/topic/3959/2 | @FantasyVR|
+https://forum.taichi-lang.cn/t/topic/3959/2 | @FantasyVR| Done |
 https://forum.taichi-lang.cn/t/topic/3983 | @turbo0628|
 
 
