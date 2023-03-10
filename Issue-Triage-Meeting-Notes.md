@@ -3,17 +3,17 @@
 ### Action Item for this week
 | Task         | Assignee       | Status        | Action       | Note         |
 | :---         |     :---:      |    :---:      | :---         | :---         |
-https://github.com/taichi-dev/taichi/issues/7242 | @bobcao3 |
+https://github.com/taichi-dev/taichi/issues/7242 | @bobcao3 | 
 https://github.com/taichi-dev/taichi/issues/7258 | @jim19930609 |
-https://github.com/taichi-dev/taichi/issues/7274 | @ailzhang |
-https://github.com/taichi-dev/taichi/issues/7453 | @strongoier |
-https://github.com/taichi-dev/taichi/issues/7464 | @bobcao3 |
+https://github.com/taichi-dev/taichi/issues/7274 | @ailzhang | Done|
+https://github.com/taichi-dev/taichi/issues/7453 | @strongoier | Done|
+https://github.com/taichi-dev/taichi/issues/7464 | @bobcao3 | Done|
 https://github.com/taichi-dev/taichi/issues/7470 | @ailzhang|
 https://github.com/taichi-dev/taichi/issues/7472 | @ailzhang|
-https://github.com/taichi-dev/taichi/issues/7473 | @erizmr|
+https://github.com/taichi-dev/taichi/issues/7473 | @erizmr| Done|
 https://github.com/taichi-dev/taichi/issues/7477 | @ailzhang|
-https://forum.taichi-lang.cn/t/topic/4018 | @erizmr|
-https://forum.taichi-lang.cn/t/topic/4016 | @turbo0628|
+https://forum.taichi-lang.cn/t/topic/4018 | @erizmr| Done |
+https://forum.taichi-lang.cn/t/topic/4016 | @FantasyVR| Done|
 https://forum.taichi-lang.cn/t/topic/3994 | @jim19930609|
 https://forum.taichi-lang.cn/t/topic/3959/2 | @FantasyVR|
 https://forum.taichi-lang.cn/t/topic/3983 | @turbo0628|
