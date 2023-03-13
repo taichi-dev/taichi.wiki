@@ -1,3 +1,21 @@
+# Week of 2022/03/10
+### Action Item for this week
+| Task         | Assignee       | Status        | Action       | Note         |
+| :---         |     :---:      |    :---:      | :---         | :---         |
+| [#7242](https://github.com/taichi-dev/taichi/issues/7242) | @bobcao3        |        |        |      |
+| [#7258](https://github.com/taichi-dev/taichi/issues/7258) | @jim19930609    |        |        |      |
+| [forum.3994](https://forum.taichi-lang.cn/t/topic/3994)   | @jim19930609    |        |        |      |
+| [#7483](https://github.com/taichi-dev/taichi/issues/7483) | @ailzhang       |        |        |      |
+| [#7493](https://github.com/taichi-dev/taichi/issues/7493) | @turbo0628      |        |        |      |
+| [#7510](https://github.com/taichi-dev/taichi/issues/7510) | @turbo0628      |        |        |      |
+| [#7523](https://github.com/taichi-dev/taichi/issues/7523) | @魔法少女赵志辉 |        |        |      |
+| [forum.4052](https://forum.taichi-lang.cn/t/topic/4052)   | @ailzhang       |        |        |      |
+| [forum.4043](https://forum.taichi-lang.cn/t/topic/4043)   | @FantasyVR      |        |        |      |
+| [forum.4047](https://forum.taichi-lang.cn/t/topic/4047)   | @erizmr         |        |        |      |
+| [forum.4034](https://forum.taichi-lang.cn/t/topic/4034)   | @FantasyVR      |        |        |      |
+| [forum.4024](https://forum.taichi-lang.cn/t/topic/4024)   | @turbo0628      |        |        |      |
+| doc tutorials                                             | @neozhaoliang   |        |        |      |
+
 
 # Week of 2022/03/03
 ### Action Item for this week
