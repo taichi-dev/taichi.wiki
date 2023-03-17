@@ -3,11 +3,11 @@
 | Task         | Assignee       | Status        | Action       | Note         |
 | :---         |     :---:      |    :---:      | :---         | :---         |
 | [#7242](https://github.com/taichi-dev/taichi/issues/7242) | @bobcao3        |        |        |      |
-| [#7258](https://github.com/taichi-dev/taichi/issues/7258) | @jim19930609    |        |        |      |
+| [#7258](https://github.com/taichi-dev/taichi/issues/7258) | @jim19930609    | Done   |        |      |
 | [forum.3994](https://forum.taichi-lang.cn/t/topic/3994)   | @jim19930609    |        |        |      |
 | [#7483](https://github.com/taichi-dev/taichi/issues/7483) | @ailzhang       |        |        |      |
 | [#7493](https://github.com/taichi-dev/taichi/issues/7493) | @turbo0628      |        |        |      |
-| [#7510](https://github.com/taichi-dev/taichi/issues/7510) | @turbo0628      |        |        |      |
+| [#7510](https://github.com/taichi-dev/taichi/issues/7510) | @turbo0628      | Done    |        |      |
 | [#7523](https://github.com/taichi-dev/taichi/issues/7523) | @dream189fre |        |        |      |
 | [forum.4052](https://forum.taichi-lang.cn/t/topic/4052)   | @ailzhang       |        |        |      |
 | [forum.4043](https://forum.taichi-lang.cn/t/topic/4043)   | @FantasyVR      |        |        |      |
