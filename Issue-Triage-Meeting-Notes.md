@@ -1,3 +1,18 @@
+# Week of 2022/03/31
+### Action Item for this week
+| Task         | Assignee       | Status        | Action       | Note         |
+| :---         |     :---:      |    :---:      | :---         | :---         |
+| [#7541](https://github.com/taichi-dev/taichi/issues/7541) | @lin-hitonami        |        |        |      |
+| [#7242](https://github.com/taichi-dev/taichi/issues/7242) | @jim19930609    |    |        |      |
+| [#7572](https://github.com/taichi-dev/taichi/issues/7572) | @ailzhang, @erizmr    |    |        |      |
+| [#7579](https://github.com/taichi-dev/taichi/issues/7579) | @neozhaoliang, @lin-hitonami        |        |        |      |
+| [#7594](https://github.com/taichi-dev/taichi/issues/7594) | @PGZXB      |        |        |      |
+| [#7595](https://github.com/taichi-dev/taichi/issues/7595) | @neozhaoliang      |     |        |      |
+| [#7602](https://github.com/taichi-dev/taichi/issues/7602) | @feisuzhu, @Zilize |        |        |      |
+| [#7637](https://github.com/taichi-dev/taichi/issues/7637) | @ailzhang |        |        |      |
+| [#7645](https://github.com/taichi-dev/taichi/issues/7645) | @jim19930609 |        |        |      |
+
+
 # Week of 2022/03/10
 ### Action Item for this week
 | Task         | Assignee       | Status        | Action       | Note         |
