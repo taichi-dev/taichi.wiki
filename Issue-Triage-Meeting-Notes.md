@@ -5,6 +5,24 @@
 | [#7541](https://github.com/taichi-dev/taichi/issues/7541) | @lin-hitonami        |        |        |      |
 | [#7242](https://github.com/taichi-dev/taichi/issues/7242) | @jim19930609    |    |        |      |
 | [#7572](https://github.com/taichi-dev/taichi/issues/7572) | @ailzhang, @erizmr    |    |        |      |
+| [#7594](https://github.com/taichi-dev/taichi/issues/7594) | @PGZXB      |        |        |      |
+| [#7595](https://github.com/taichi-dev/taichi/issues/7595) | @neozhaoliang      |     |        |      |
+| [#7645](https://github.com/taichi-dev/taichi/issues/7645) | @jim19930609 |        |        |      |
+| [#7629](https://github.com/taichi-dev/taichi/issues/7629) | @ailzhang |        |        |      |
+| [#7850](https://github.com/taichi-dev/taichi/issues/7850) | @ailzhang|        |        |      |
+| [#7654](https://github.com/taichi-dev/taichi/issues/7654) | @yuanming-hu|        |        |      |
+| [#7677](https://github.com/taichi-dev/taichi/issues/7677) | @ailzhang|        |        |      |
+| [#7678](https://github.com/taichi-dev/taichi/issues/7678) | @jim19930609|        |        |      |
+| [forum.2529](https://forum.taichi-lang.cn/t/topic/2529)   | @jim19930609      |        |        |      |
+
+
+# Week of 2022/03/31
+### Action Item for this week
+| Task         | Assignee       | Status        | Action       | Note         |
+| :---         |     :---:      |    :---:      | :---         | :---         |
+| [#7541](https://github.com/taichi-dev/taichi/issues/7541) | @lin-hitonami        |        |        |      |
+| [#7242](https://github.com/taichi-dev/taichi/issues/7242) | @jim19930609    |    |        |      |
+| [#7572](https://github.com/taichi-dev/taichi/issues/7572) | @ailzhang, @erizmr    |    |        |      |
 | [#7579](https://github.com/taichi-dev/taichi/issues/7579) | @neozhaoliang, @lin-hitonami        |        |        |      |
 | [#7594](https://github.com/taichi-dev/taichi/issues/7594) | @PGZXB      |        |        |      |
 | [#7595](https://github.com/taichi-dev/taichi/issues/7595) | @neozhaoliang      |     |        |      |
