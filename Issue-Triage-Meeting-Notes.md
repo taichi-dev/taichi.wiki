@@ -3,7 +3,7 @@
 | Task         | Assignee       | Status        | Action       | Note         |
 | :---         |     :---:      |    :---:      | :---         | :---         |
 | [#7645](https://github.com/taichi-dev/taichi/issues/7645) | @jim19930609        |        |        |      |
-| [#7650](https://github.com/taichi-dev/taichi/issues/7650) | @ailzhang    |    |        |      |
+| [#7650](https://github.com/taichi-dev/taichi/issues/7650) | @ailzhang    | done   |        |      |
 | [#7713](https://github.com/taichi-dev/taichi/issues/7713) | @PENGUINLIONG    |    |        |      |
 | [#7728](https://github.com/taichi-dev/taichi/issues/7728) | @PENGUINLIONG      |        |        |      |
 | [#7753](https://github.com/taichi-dev/taichi/issues/7753) | @jim19930609      |     |        |      |
