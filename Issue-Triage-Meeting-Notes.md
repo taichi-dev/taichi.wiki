@@ -2,10 +2,10 @@
 ### Action Item for this week
 | Task         | Assignee       | Status        | Action       | Note         |
 | :---         |     :---:      |    :---:      | :---         | :---         |
-| [#7753](https://github.com/taichi-dev/taichi/issues/7753) | @jim19930609    |    |        |      |
+| [#7753](https://github.com/taichi-dev/taichi/issues/7753) | @jim19930609    |   done |        |      |
 | [#7774](https://github.com/taichi-dev/taichi/issues/7774) | @erizmr    |    |        |      |
 | [#7775](https://github.com/taichi-dev/taichi/issues/7775) | @ailzhang      |        |        |      |
-| [#7779](https://github.com/taichi-dev/taichi/issues/7779) | @jim19930609      |     |        |      |
+| [#7779](https://github.com/taichi-dev/taichi/issues/7779) | @zxlbig      |     |        |      |
 | [#7787](https://github.com/taichi-dev/taichi/issues/7787) | @FantasyVR      |        |        |      |
 | [#7792](https://github.com/taichi-dev/taichi/issues/7792) | @chunleili      |     |        |      |
 | [forum.4211](https://forum.taichi-lang.cn/t/topic/4211) | @neozhaoliang | done?       |        |      |
