@@ -1,3 +1,21 @@
+# Week of 2022/04/21
+### Action Item for this week
+| Task         | Assignee       | Status        | Action       | Note         |
+| :---         |     :---:      |    :---:      | :---         | :---         |
+| [#7728](https://github.com/taichi-dev/taichi/issues/7728) | @PENGUINLIONG        |        |        |      |
+| [#7753](https://github.com/taichi-dev/taichi/issues/7753) | @jim19930609    |    |        |      |
+| [#7774](https://github.com/taichi-dev/taichi/issues/7774) | @erizmr    |    |        |      |
+| [#7775](https://github.com/taichi-dev/taichi/issues/7775) | @ailzhang      |        |        |      |
+| [#7779](https://github.com/taichi-dev/taichi/issues/7779) | @jim19930609      |     |        |      |
+| [#7787](https://github.com/taichi-dev/taichi/issues/7787) | @FantasyVR      |        |        |      |
+| [#7792](https://github.com/taichi-dev/taichi/issues/7792) | @chunleili      |     |        |      |
+| [forum.4211](https://forum.taichi-lang.cn/t/topic/4211) | @neozhaoliang | done?       |        |      |
+| [forum.4184](https://forum.taichi-lang.cn/t/topic/4184) | @neozhaoliang |  replied      |        |      |
+| [forum.4203](https://forum.taichi-lang.cn/t/topic/4203) | @ailzhang |        |        |      |
+| [forum.4186](https://forum.taichi-lang.cn/t/topic/4186) | @PENGUINLIONG |        |        |      |
+| [forum.4189](https://forum.taichi-lang.cn/t/topic/4189) | @neozhaoliang |        |        |      |
+| [forum.4175](https://forum.taichi-lang.cn/t/topic/4175) | @jim19930609 |        |        |      |
+
 # Week of 2022/04/14
 ### Action Item for this week
 | Task         | Assignee       | Status        | Action       | Note         |
