@@ -2,7 +2,6 @@
 ### Action Item for this week
 | Task         | Assignee       | Status        | Action       | Note         |
 | :---         |     :---:      |    :---:      | :---         | :---         |
-| [#7728](https://github.com/taichi-dev/taichi/issues/7728) | @PENGUINLIONG        |        |        |      |
 | [#7753](https://github.com/taichi-dev/taichi/issues/7753) | @jim19930609    |    |        |      |
 | [#7774](https://github.com/taichi-dev/taichi/issues/7774) | @erizmr    |    |        |      |
 | [#7775](https://github.com/taichi-dev/taichi/issues/7775) | @ailzhang      |        |        |      |
