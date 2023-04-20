@@ -8,8 +8,8 @@
 | [#7779](https://github.com/taichi-dev/taichi/issues/7779) | @zxlbig      |     |        |      |
 | [#7787](https://github.com/taichi-dev/taichi/issues/7787) | @FantasyVR      |        |        |      |
 | [#7792](https://github.com/taichi-dev/taichi/issues/7792) | @chunleili      |     |        |      |
-| [forum.4211](https://forum.taichi-lang.cn/t/topic/4211) | @neozhaoliang | done?       |        |      |
-| [forum.4184](https://forum.taichi-lang.cn/t/topic/4184) | @neozhaoliang |  replied      |        |      |
+| [forum.4211](https://forum.taichi-lang.cn/t/topic/4211) | @neozhaoliang | done       |        |      |
+| [forum.4184](https://forum.taichi-lang.cn/t/topic/4184) | @neozhaoliang |        |        |      |
 | [forum.4203](https://forum.taichi-lang.cn/t/topic/4203) | @ailzhang |        |        |      |
 | [forum.4186](https://forum.taichi-lang.cn/t/topic/4186) | @PENGUINLIONG |        |        |      |
 | [forum.4189](https://forum.taichi-lang.cn/t/topic/4189) | @neozhaoliang |        |        |      |
