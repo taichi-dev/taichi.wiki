@@ -12,7 +12,7 @@
 | [forum.4184](https://forum.taichi-lang.cn/t/topic/4184) | @neozhaoliang |        |        |      |
 | [forum.4203](https://forum.taichi-lang.cn/t/topic/4203) | @neozhaoliang |        |        |      |
 | [forum.4186](https://forum.taichi-lang.cn/t/topic/4186) | @PENGUINLIONG |        |        |      |
-| [forum.4189](https://forum.taichi-lang.cn/t/topic/4189) | @neozhaoliang |        |        |      |
+| [forum.4189](https://forum.taichi-lang.cn/t/topic/4189) | @neozhaoliang |    done    |        |      |
 | [forum.4175](https://forum.taichi-lang.cn/t/topic/4175) | @jim19930609 |        |        |      |
 
 # Week of 2022/04/14
