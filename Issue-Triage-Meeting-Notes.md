@@ -1,3 +1,21 @@
+# Week of 2022/04/28
+| Task         | Assignee       | Status        | Action       | Note         |
+| :---         |     :---:      |    :---:      | :---         | :---         |
+| [#7774](https://github.com/taichi-dev/taichi/issues/7774) | @erizmr    |   |        |      |
+| [#7775](https://github.com/taichi-dev/taichi/issues/7775) | @ailzhang    |   |        |      |
+| [#7792](https://github.com/taichi-dev/taichi/issues/7792) | @chunleili    |   |        |      |
+| [#7821](https://github.com/taichi-dev/taichi/issues/7821) | @lin-hitonami    |  WIP |        |      |
+| [#7822](https://github.com/taichi-dev/taichi/issues/7822) | @lin-hitonami    | Done  |        |      |
+| [#7826](https://github.com/taichi-dev/taichi/issues/7826) | @turbo0628   | Done |        |      |
+| [#7842](https://github.com/taichi-dev/taichi/issues/7842) | @zxlbig   |  Done |        |      |
+| [#7844](https://github.com/taichi-dev/taichi/issues/7844) | @jim19930609   |  WIP |        |      |
+| [#7855](https://github.com/taichi-dev/taichi/issues/7855) | @lin-hitonami    | Done  |        |      |
+| [forum.4203](https://forum.taichi-lang.cn/t/topic/4203) | @neozhaoliang    |  Done |        |      |
+| [forum.4186](https://forum.taichi-lang.cn/t/topic/4186) | @ailzhang    |   |        |      |
+| [forum.4175](https://forum.taichi-lang.cn/t/topic/4175) | @jim19930609   |  Done |        |      |
+| [forum.4232](https://forum.taichi-lang.cn/t/topic/4232) | @zxlbig   |   |        |      |
+| [forum.4235](https://forum.taichi-lang.cn/t/topic/4235) | @houkensjtu  |   |        |      |
+
 # Week of 2022/04/21
 ### Action Item for this week
 | Task         | Assignee       | Status        | Action       | Note         |
