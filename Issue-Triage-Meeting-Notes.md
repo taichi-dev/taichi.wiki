@@ -3,7 +3,9 @@
 | Task         | Assignee       | Status        | Action       | Note         |
 | :---         |     :---:      |    :---:      | :---         | :---         |
 | [#7774](https://github.com/taichi-dev/taichi/issues/7774) | @erizmr    |   |        |      |
-| [#7775](https://github.com/taichi-dev/taichi/issues/7775) | @ailzhang    |   |        |      |
+| [#7775](https://github.com/taichi-dev/taichi/issues/7775) | @dream189free    |   |        |      |
+| [#7904](https://github.com/taichi-dev/taichi/issues/7904) | @feisuzhu   |   |        |      |
+| [#7913](https://github.com/taichi-dev/taichi/issues/7913) | @feisuzhu    |   |        |      |
 | [#7792](https://github.com/taichi-dev/taichi/issues/7792) | @chunleili    |   |        |      |
 | [#7821](https://github.com/taichi-dev/taichi/issues/7821) | @lin-hitonami    |  WIP |        |      |
 | [#7822](https://github.com/taichi-dev/taichi/issues/7822) | @lin-hitonami    | Done  |        |      |
