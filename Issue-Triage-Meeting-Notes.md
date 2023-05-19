@@ -1,3 +1,27 @@
+# Week of 2022/05/19
+### Action Item for this week
+| Task         | Assignee       | Status        | Action       | Note         |
+| :---         |     :---:      |    :---:      | :---         | :---         |
+| [#7915](https://github.com/taichi-dev/taichi/issues/7915) | @ailzhang    |   |        |      |
+| [#7916](https://github.com/taichi-dev/taichi/issues/7916) | @houkensjtu    |   |        |      |
+| [#7917](https://github.com/taichi-dev/taichi/issues/7917) | @zxlbig   |   |        |      |
+| [#7913](https://github.com/taichi-dev/taichi/issues/7946) | @lin-hitonami    |   |        |      |
+| [#7792](https://github.com/taichi-dev/taichi/issues/7955) | @neozhaoliang    |   |        |      |
+| [#7821](https://github.com/taichi-dev/taichi/issues/8002) | @neozhaoliang    |  |        |      |
+| [#7822](https://github.com/taichi-dev/taichi/issues/8024) | @lin-hitonami    |  |        |      |
+| [#7826](https://github.com/taichi-dev/taichi/issues/8027) | @ailzhang   | |        |      |
+| [#7842](https://github.com/taichi-dev/taichi/issues/8037) | @lin-hitonami   |  |        |      |
+| [#7844](https://github.com/taichi-dev/taichi/issues/8039) | @jim19930609   |  |        |      |
+| [#7855](https://github.com/taichi-dev/taichi/issues/8042) | @jim19930609    |  |        |      |
+| [forum.4203](https://forum.taichi-lang.cn/t/topic/4307) | @neozhaoliang    |  |        |      |
+| [forum.4203](https://forum.taichi-lang.cn/t/topic/4262) | @ailzhang    |  |        |      |
+| [forum.4203](https://forum.taichi-lang.cn/t/topic/4329) | @ailzhang    |  |        |      |
+| [forum.4186](https://forum.taichi-lang.cn/t/topic/4326) | @neozhaoliang    |   |        |      |
+| [forum.4175](https://forum.taichi-lang.cn/t/topic/3351) | @neozhaoliang   |  |        |      |
+| [forum.4232](https://forum.taichi-lang.cn/t/topic/4320) | @turbo0628   |   |        |      |
+| [forum.4235](https://forum.taichi-lang.cn/t/topic/4318) | @ailzhang, @jim19930609  |   |        |      |
+| [forum.4235](https://forum.taichi-lang.cn/t/topic/4293) | @neozhaoliang  |   |        |      |
+
 # Week of 2022/04/28
 ### Action Item for this week
 | Task         | Assignee       | Status        | Action       | Note         |
