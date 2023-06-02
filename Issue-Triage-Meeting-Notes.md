@@ -8,7 +8,7 @@
 | [#8027](https://github.com/taichi-dev/taichi/issues/8027) | @ailzhang    |  |        |      |
 | [#8042](https://github.com/taichi-dev/taichi/issues/8042) | @jim19930609   |  |        |      |
 | [#8052](https://github.com/taichi-dev/taichi/issues/8052) | @jim19930609   |  |        |      |
-| [#8055](https://github.com/taichi-dev/taichi/issues/8055) | @PENGUINLIONG   |  |        |      |
+| [#8055](https://github.com/taichi-dev/taichi/issues/8055) | @PENGUINLIONG   | Done |        |      |
 | [#8057](https://github.com/taichi-dev/taichi/issues/8057) | @jim19930609   |  |        |      |
 | [#8077](https://github.com/taichi-dev/taichi/issues/8077) | @ailzhang   |  |        |      |
 | [#8078](https://github.com/taichi-dev/taichi/issues/8078) | @jim19930609   |  |        |      |
