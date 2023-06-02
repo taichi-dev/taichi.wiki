@@ -1,3 +1,20 @@
+# Week of 2022/06/02
+### Action Item for this week
+| Task         | Assignee       | Status        | Action       | Note         |
+| :---         |     :---:      |    :---:      | :---         | :---         |
+| [#7917](https://github.com/taichi-dev/taichi/issues/7917) | @ailzhang   |   |        |      |
+| [#7913](https://github.com/taichi-dev/taichi/issues/7913) | @lin-hitonami    |   |        |      |
+| [#8024](https://github.com/taichi-dev/taichi/issues/8024) | @listerly    |   |        |      |
+| [#8027](https://github.com/taichi-dev/taichi/issues/8027) | @ailzhang    |  |        |      |
+| [#8042](https://github.com/taichi-dev/taichi/issues/8042) | @jim19930609   |  |        |      |
+| [#8052](https://github.com/taichi-dev/taichi/issues/8052) | @jim19930609   |  |        |      |
+| [#8055](https://github.com/taichi-dev/taichi/issues/8055) | @PENGUINLIONG   |  |        |      |
+| [#8057](https://github.com/taichi-dev/taichi/issues/8057) | @jim19930609   |  |        |      |
+| [#8077](https://github.com/taichi-dev/taichi/issues/8077) | @ailzhang   |  |        |      |
+| [#8078](https://github.com/taichi-dev/taichi/issues/8078) | @jim19930609   |  |        |      |
+| [forum.4329](https://forum.taichi-lang.cn/t/topic/4329) | @ailzhang    |  |        |      |
+| [forum.4318](https://forum.taichi-lang.cn/t/topic/4318) | @neozhaoliang    |  |        |      |
+
 # Week of 2022/05/19
 ### Action Item for this week
 | Task         | Assignee       | Status        | Action       | Note         |
