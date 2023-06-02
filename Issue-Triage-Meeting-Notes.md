@@ -11,7 +11,7 @@
 | [#8055](https://github.com/taichi-dev/taichi/issues/8055) | @PENGUINLIONG   | Done |        |      |
 | [#8057](https://github.com/taichi-dev/taichi/issues/8057) | @jim19930609   |  |        |      |
 | [#8077](https://github.com/taichi-dev/taichi/issues/8077) | @listerly   | Done |        |      |
-| [#8078](https://github.com/taichi-dev/taichi/issues/8078) | @jim19930609   |  |        |      |
+| [#8078](https://github.com/taichi-dev/taichi/issues/8078) | @jim19930609   | Done |        |      |
 | [forum.4329](https://forum.taichi-lang.cn/t/topic/4329) | @ailzhang    |  |        |      |
 | [forum.4318](https://forum.taichi-lang.cn/t/topic/4318) | @neozhaoliang    |  |        |      |
 
