@@ -1,3 +1,14 @@
+# Week of 2022/06/16
+### Action Item for this week
+| Task         | Assignee       | Status        | Action       | Note         |
+| :---         |     :---:      |    :---:      | :---         | :---         |
+| [#8024](https://github.com/taichi-dev/taichi/issues/8024) | @lin-hitonami   |   |        |      |
+| [#8042](https://github.com/taichi-dev/taichi/issues/8042) | @jim19930609    |   |        |      |
+| [#8131](https://github.com/taichi-dev/taichi/issues/8131) | @lin-hitonami   |  |        |      |
+| [#8133](https://github.com/taichi-dev/taichi/issues/8133) | @jim19930609   |  |        |      |
+| [forum.4393](https://forum.taichi-lang.cn/t/topic/4393) | @jim19930609    |  |        |      |
+
+
 # Week of 2022/06/09
 ### Action Item for this week
 | Task         | Assignee       | Status        | Action       | Note         |
