@@ -2,10 +2,7 @@
 ### Action Item for this week
 | Task         | Assignee       | Status        | Action       | Note         |
 | :---         |     :---:      |    :---:      | :---         | :---         |
-| [#8042](https://github.com/taichi-dev/taichi/issues/8042) | @jim19930609    |   |        |      |
-| [#8183](https://github.com/taichi-dev/taichi/issues/8183) | @ailzhang   |  |        |      |
 | [#8133](https://github.com/taichi-dev/taichi/issues/8133) | @jim19930609   |  |        |      |
-| [forum.4393](https://forum.taichi-lang.cn/t/topic/4393) | @jim19930609    |  |        |      |
 
 
 # Week of 2022/06/16
